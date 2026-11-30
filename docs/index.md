@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.11.29</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.11.30</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,12 +18,13 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[32](./archive/2026/城市经济.md)|[105](./archive/2026/金融学.md)|[32](./archive/2026/AI与经济学.md)|[32](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[33](./archive/2026/城市经济.md)|[128](./archive/2026/金融学.md)|[32](./archive/2026/AI与经济学.md)|[35](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**Universal power law and condensation of wealth or population in nonequilibrium exchange games**|Oleg A. Igoshin et.al.|[2611.36578](http://arxiv.org/abs/2611.36578)|<span class="null">—</span>|
 |**2026-11-25**|**Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces**|Alexis Comber et.al.|[2611.34214](http://arxiv.org/abs/2611.34214)|<span class="null">—</span>|
 |**2026-11-16**|**A Game of Throngs: How Spotlight Tourism Reshapes Local Economies**|Mafalda Batalha et.al.|[2611.21364](http://arxiv.org/abs/2611.21364)|<span class="null">—</span>|
 |**2026-11-13**|**DySENSE: Dynamic Spatiotemporal ENergy Synthesis and Emulation with Satellite Imagery**|Kailai Sun et.al.|[2611.17878](http://arxiv.org/abs/2611.17878)|**[link](https://github.com/kailaisun/DySENSE)**|
@@ -61,6 +62,29 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**Collective Criticality through Adaptive Investor-Market Feedback**|Jiazhen Liu et.al.|[2611.37279](http://arxiv.org/abs/2611.37279)|<span class="null">—</span>|
+|**2026-11-27**|**Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception**|Bing Li et.al.|[2611.37251](http://arxiv.org/abs/2611.37251)|<span class="null">—</span>|
+|**2026-11-27**|**LLM Agent Performance on Obfuscated Financial Data**|David Bencsik et.al.|[2611.37177](http://arxiv.org/abs/2611.37177)|<span class="null">—</span>|
+|**2026-11-27**|**UniMap-Verify: One-Class Map-Image Consistency Verification with MLLM-Guided Semantic Hard Negatives**|Bokang Yang et.al.|[2611.37133](http://arxiv.org/abs/2611.37133)|**[link](https://github.com/yangbokang/UniMap-Verify)**|
+|**2026-11-27**|**FedRCA: Rank-Conjugate Adaptation for Heterogeneous-Rank Federated LoRA**|Yiming Chen et.al.|[2611.37101](http://arxiv.org/abs/2611.37101)|<span class="null">—</span>|
+|**2026-11-27**|**Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning**|Zinuo Li et.al.|[2611.36990](http://arxiv.org/abs/2611.36990)|<span class="null">—</span>|
+|**2026-11-27**|**Lightweight Tool Probing: Showing LLM Agents What Their Tools Return**|Yuchen Mao et.al.|[2611.36974](http://arxiv.org/abs/2611.36974)|<span class="null">—</span>|
+|**2026-11-27**|**G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning**|Jue Hou et.al.|[2611.36935](http://arxiv.org/abs/2611.36935)|**[link](https://github.com/XMUDeepLIT/G-Skill)**|
+|**2026-11-27**|**Links Are Not Enough: Higher-Order Structure and Bargaining over Coherent Agreements**|Tomohiro Uchiyama et.al.|[2611.36900](http://arxiv.org/abs/2611.36900)|<span class="null">—</span>|
+|**2026-11-26**|**MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution**|Litong Liu et.al.|[2611.36706](http://arxiv.org/abs/2611.36706)|<span class="null">—</span>|
+|**2026-11-26**|**A Bayesian scale-mixture power-asymmetric model for quantile regression with an application to tail-risk forecasting**|Nikita Rawat et.al.|[2611.36600](http://arxiv.org/abs/2611.36600)|<span class="null">—</span>|
+|**2026-11-26**|**From a Billion Poses to One: Global Registration of 2D Histology to MRI Volumes**|Stefan Brandstätter et.al.|[2611.36553](http://arxiv.org/abs/2611.36553)|<span class="null">—</span>|
+|**2026-11-26**|**Innovation, Liquidity and Banks**|Gerasimos Lianos et.al.|[2611.36268](http://arxiv.org/abs/2611.36268)|<span class="null">—</span>|
+|**2026-11-26**|**Product Cycle and the Industry Cycle**|Gerasimos Lianos et.al.|[2611.35963](http://arxiv.org/abs/2611.35963)|<span class="null">—</span>|
+|**2026-11-26**|**Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training**|Mingzhe Ye et.al.|[2611.35793](http://arxiv.org/abs/2611.35793)|<span class="null">—</span>|
+|**2026-11-26**|**CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis**|Huayi Wang et.al.|[2611.35717](http://arxiv.org/abs/2611.35717)|<span class="null">—</span>|
+|**2026-11-26**|**TIMA: Test-Time Internalization for Agentic Memory**|Xiaohang Sui et.al.|[2611.35707](http://arxiv.org/abs/2611.35707)|<span class="null">—</span>|
+|**2026-11-26**|**Failed Rollouts Still Teach: Teacher-Free Supervision for Code Repair**|Chenyu Zhou et.al.|[2611.35651](http://arxiv.org/abs/2611.35651)|<span class="null">—</span>|
+|**2026-11-26**|**TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models**|Soomin Lee et.al.|[2611.35568](http://arxiv.org/abs/2611.35568)|<span class="null">—</span>|
+|**2026-11-26**|**Limits of Per-Group Privacy Gates for Synthetic Tables: Sample-Size Floors, Pooled Masking, and Three Failed Specifications**|Aniket Tapre et.al.|[2611.35410](http://arxiv.org/abs/2611.35410)|<span class="null">—</span>|
+|**2026-11-25**|**Post-Hoc Critic Comparison and Adaptive Routing via Split-Point Analysis for Offline Reinforcement Learning**|Zhizhong Zhao et.al.|[2611.35248](http://arxiv.org/abs/2611.35248)|<span class="null">—</span>|
+|**2026-11-25**|**Tracking the multiscale celerity of turbulent wall footprints**|Massimo Miozzi et.al.|[2611.35204](http://arxiv.org/abs/2611.35204)|<span class="null">—</span>|
+|**2026-11-25**|**Contrasting anisotropic lattice responses of the $5d^1$ wolframites MgReO$_4$ and ZnReO$_4$**|Ugne Miniotaite et.al.|[2611.35074](http://arxiv.org/abs/2611.35074)|<span class="null">—</span>|
 |**2026-11-25**|**PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank**|Bich Ngoc Doan et.al.|[2611.34785](http://arxiv.org/abs/2611.34785)|**[link](https://github.com/swiss-ai/personafactory)**|
 |**2026-11-25**|**Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models**|Zikai Zhang et.al.|[2611.34614](http://arxiv.org/abs/2611.34614)|<span class="null">—</span>|
 |**2026-11-25**|**M $^{2}$ AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation**|Liufan Tan et.al.|[2611.34560](http://arxiv.org/abs/2611.34560)|<span class="null">—</span>|
@@ -208,6 +232,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**Technological progress and innovation cascades in Watts-Strogatz networks**|Allan R. Vieira et.al.|[2611.36537](http://arxiv.org/abs/2611.36537)|<span class="null">—</span>|
+|**2026-11-25**|**Evaluating Prior Art Search with Large Language Models: Linguistic Complexity and Benchmark Challenges**|Renukswamy Chikkamath et.al.|[2611.35201](http://arxiv.org/abs/2611.35201)|<span class="null">—</span>|
+|**2026-10-29**|**Drift or Immaturity? Correcting for Maturity Matters, Learning a Young Cohort's Own Timing Rarely Helps**|Aaron Ontoyin Yin et.al.|[2611.34991](http://arxiv.org/abs/2611.34991)|**[link](https://github.com/Vela-Research/drift-or-immaturity)**|
 |**2026-11-25**|**Can Large Language Models Estimate the Likely Technological Impact of Scientific Research? Evidence from Biotechnology**|Zhiyu Tao et.al.|[2611.34300](http://arxiv.org/abs/2611.34300)|<span class="null">—</span>|
 |**2026-11-23**|**Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study**|Sayed Amir Karim et.al.|[2611.31442](http://arxiv.org/abs/2611.31442)|**[link](https://github.com/pelloran-inc/pelloran-safety-lens)**|
 |**2026-11-18**|**Chemistry by Design (CbyD): A Machine-Readable Dataset of Expert-Curated Total Synthesis Routes**|Ryan E. Williams et.al.|[2611.24996](http://arxiv.org/abs/2611.24996)|<span class="null">—</span>|
