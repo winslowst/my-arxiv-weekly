@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,7 +22,7 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[33](./docs/archive/2026/城市经济.md)|[128](./docs/archive/2026/金融学.md)|[32](./docs/archive/2026/AI与经济学.md)|[35](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[33](./docs/archive/2026/城市经济.md)|[158](./docs/archive/2026/金融学.md)|[32](./docs/archive/2026/AI与经济学.md)|[40](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
@@ -62,12 +62,42 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**DELTA: Online Disturbance Learning for Cross-Track Vehicle Dynamics Prediction in Autonomous Racing**|Niklas Holle et.al.|[2611.41687](http://arxiv.org/abs/2611.41687)|null|
+|**2026-11-30**|**Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries**|Owais Aijaz et.al.|[2611.41565](http://arxiv.org/abs/2611.41565)|null|
+|**2026-11-30**|**Sparse Spectral Precision Matrix Estimation for High-Dimensional Time Series**|Lili Wang et.al.|[2611.41520](http://arxiv.org/abs/2611.41520)|null|
+|**2026-11-30**|**Programmatic Multimodal Memory: Learning to Read Long Videos with Code**|Xuanming Shang et.al.|[2611.41408](http://arxiv.org/abs/2611.41408)|null|
+|**2026-11-30**|**The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold**|Peng Liu et.al.|[2611.41373](http://arxiv.org/abs/2611.41373)|null|
+|**2026-11-30**|**Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening**|Qian'ang Mao et.al.|[2611.41303](http://arxiv.org/abs/2611.41303)|null|
+|**2026-11-30**|**Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds**|Anbang Wang et.al.|[2611.41277](http://arxiv.org/abs/2611.41277)|null|
+|**2026-11-30**|**An Explicit Distributional Representation for the SABR Model via Explosive Diffusions**|Michał Barski et.al.|[2611.40813](http://arxiv.org/abs/2611.40813)|null|
+|**2026-11-30**|**CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation**|Daewon Gwak et.al.|[2611.40811](http://arxiv.org/abs/2611.40811)|null|
+|**2026-11-30**|**ABLE: Anchor-Based Linear Equivalence for Reconstructing DRAM Address Mappings**|Jiajie Wen et.al.|[2611.40493](http://arxiv.org/abs/2611.40493)|null|
+|**2026-11-30**|**Ramsey Cass Koopmans and a Central Bank:An Exploration of Asymptotic Stability**|Sergey Patsuk et.al.|[2611.40387](http://arxiv.org/abs/2611.40387)|null|
+|**2026-11-30**|**LogPIM: Low-Overhead Logarithmic Arithmetic for HBM-Based Processing-in-Memory**|Taewoon Kang et.al.|[2611.40272](http://arxiv.org/abs/2611.40272)|null|
+|**2026-11-29**|**HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours**|Yucheng Wang et.al.|[2611.39976](http://arxiv.org/abs/2611.39976)|null|
+|**2026-11-29**|**One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL**|Juhyeon Kim et.al.|[2611.39859](http://arxiv.org/abs/2611.39859)|**[link](https://github.com/juhyeon-ai/OnePrior)**|
+|**2026-11-29**|**PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models**|Chong Tian et.al.|[2611.39813](http://arxiv.org/abs/2611.39813)|null|
+|**2026-11-29**|**Variance-weighted measurement planning and rank-aware adaptive precision for quantum subspace eigensolvers**|Ginanjar Utama et.al.|[2611.39733](http://arxiv.org/abs/2611.39733)|null|
+|**2026-11-29**|**CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills**|Jiayin Feng et.al.|[2611.39730](http://arxiv.org/abs/2611.39730)|**[link](https://github.com/ooYooYoo/CRAFTS_code)**|
+|**2026-11-29**|**When Should a Language Model Change Its Move? Paired Shot and Pass Decisions in Purdue Football Chess**|Yuanrui Chen et.al.|[2611.39702](http://arxiv.org/abs/2611.39702)|null|
+|**2026-11-29**|**EmbodiedBrain: 3D Visual Harness for Embodied Agents**|Xinze Du et.al.|[2611.39655](http://arxiv.org/abs/2611.39655)|null|
+|**2026-11-29**|**Energy as the Fourth NTN Service: Powering Night-Side HAPS from Orbit**|Mukhtiar Ahmad et.al.|[2611.39496](http://arxiv.org/abs/2611.39496)|null|
+|**2026-11-29**|**Observing Quietly, Assisting Precisely: Detecting Personal Items based on Video Observation**|Yechi Ma et.al.|[2611.39315](http://arxiv.org/abs/2611.39315)|null|
+|**2026-11-28**|**Self-normalized jump test for high-frequency data**|Ting Tin Ma et.al.|[2611.38967](http://arxiv.org/abs/2611.38967)|null|
+|**2026-11-28**|**The Exact Stabilizability Threshold for the Belgian Chocolate Problem**|Xiang Ji et.al.|[2611.38786](http://arxiv.org/abs/2611.38786)|null|
+|**2026-11-28**|**A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators**|Venkata Sai Rajesh Malladi et.al.|[2611.38777](http://arxiv.org/abs/2611.38777)|null|
+|**2026-11-28**|**Short--Long Memory Cooperation for Streaming Scene Reconstruction**|Jiayu Xiong et.al.|[2611.38765](http://arxiv.org/abs/2611.38765)|null|
+|**2026-11-28**|**A 13CO and C18O Study of the Planck Cold Clump G148.04+0.11 - probing the initial conditions of star cluster formation**|Larry K. Morgan et.al.|[2611.38559](http://arxiv.org/abs/2611.38559)|null|
+|**2026-11-28**|**United We Stand: An Emergent Wage Phillips Curve from Collective Bargaining in an Agent-Based Goodwin Model**|Agustín Caputo Bugallo et.al.|[2611.38425](http://arxiv.org/abs/2611.38425)|null|
+|**2026-11-27**|**Strategic Repayment on Graphons: Which Payment Freezes Survive Network Sampling**|Hicham El Kaissi et.al.|[2611.38328](http://arxiv.org/abs/2611.38328)|null|
+|**2026-11-27**|**StablePrivacy: Zero-Shot Full-Body Video Anonymization Using Diffusion Models For Downstream Data Utility**|Rohit Bharadwaj et.al.|[2611.38312](http://arxiv.org/abs/2611.38312)|null|
+|**2026-11-27**|**RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures**|Minjae Choi et.al.|[2611.37751](http://arxiv.org/abs/2611.37751)|null|
 |**2026-11-27**|**Collective Criticality through Adaptive Investor-Market Feedback**|Jiazhen Liu et.al.|[2611.37279](http://arxiv.org/abs/2611.37279)|null|
 |**2026-11-27**|**Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception**|Bing Li et.al.|[2611.37251](http://arxiv.org/abs/2611.37251)|null|
 |**2026-11-27**|**LLM Agent Performance on Obfuscated Financial Data**|David Bencsik et.al.|[2611.37177](http://arxiv.org/abs/2611.37177)|null|
@@ -197,7 +227,7 @@
 |**2026-11-13**|**How Much Do Foundation Models Add to Gradient Boosting on Financial Event Sequences?**|Carlos Eduardo Martins Relvas et.al.|[2611.18914](http://arxiv.org/abs/2611.18914)|**[link](https://github.com/datarisk-io/fm-vs-gbdt-eval)**|
 |**2026-11-13**|**EventSpikeSeg: Memory-Aware Mixed-Signal Architecture for Event-Camera Spiking Segmentation**|Amir Mohammad Khadem Hosseini et.al.|[2611.18524](http://arxiv.org/abs/2611.18524)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -236,12 +266,17 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## 企业创新
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Introduction to the book: Digital Labour in a Turbulent Era**|Paola Tubaro et.al.|[2611.40771](http://arxiv.org/abs/2611.40771)|null|
+|**2026-11-30**|**The Patent Lottery: Generating a Structured Judgment Space from Single-Sample Examination**|Yehoon Jang et.al.|[2611.40504](http://arxiv.org/abs/2611.40504)|null|
+|**2026-11-28**|**Decoding Broadcast Control Information in the Starlink Ku-Band Downlink**|Haoyan Liu et.al.|[2611.38860](http://arxiv.org/abs/2611.38860)|null|
+|**2026-11-28**|**Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background**|Bayram Cakir et.al.|[2611.38835](http://arxiv.org/abs/2611.38835)|null|
+|**2026-11-28**|**Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems**|Naga Lakshmi Subha Pavan Kumar Ghantasala et.al.|[2611.38480](http://arxiv.org/abs/2611.38480)|null|
 |**2026-11-26**|**Technological progress and innovation cascades in Watts-Strogatz networks**|Allan R. Vieira et.al.|[2611.36537](http://arxiv.org/abs/2611.36537)|null|
 |**2026-11-25**|**Evaluating Prior Art Search with Large Language Models: Linguistic Complexity and Benchmark Challenges**|Renukswamy Chikkamath et.al.|[2611.35201](http://arxiv.org/abs/2611.35201)|null|
 |**2026-10-29**|**Drift or Immaturity? Correcting for Maturity Matters, Learning a Young Cohort's Own Timing Rarely Helps**|Aaron Ontoyin Yin et.al.|[2611.34991](http://arxiv.org/abs/2611.34991)|**[link](https://github.com/Vela-Research/drift-or-immaturity)**|
@@ -278,7 +313,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
