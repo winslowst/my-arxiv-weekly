@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.01</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.02</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[33](./archive/2026/城市经济.md)|[158](./archive/2026/金融学.md)|[32](./archive/2026/AI与经济学.md)|[40](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[33](./archive/2026/城市经济.md)|[173](./archive/2026/金融学.md)|[33](./archive/2026/AI与经济学.md)|[40](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -62,6 +62,21 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United**|Luciano Juvinski et.al.|[2612.02245](http://arxiv.org/abs/2612.02245)|<span class="null">—</span>|
+|**2026-12-01**|**Evaluating and Improving Concept Prediction Models for Histopathological Discovery**|Julius Hense et.al.|[2612.02224](http://arxiv.org/abs/2612.02224)|**[link](https://github.com/microsoft/HistoConceptBench)**|
+|**2026-12-01**|**Debiased Cache Hierarchy: Revealing Class Structure and Source Activation in Visual Cache Models**|Haijian Lai et.al.|[2612.01984](http://arxiv.org/abs/2612.01984)|<span class="null">—</span>|
+|**2026-12-01**|**Keeping Targets on Track: Evidence-Grounded Lightweight Infrared-Visible Video Fusion**|Chusheng Fang et.al.|[2612.01933](http://arxiv.org/abs/2612.01933)|**[link](https://github.com/fcsss/TrajLite-Fuse)**|
+|**2026-12-01**|**Tone transfer, not bit depth, governs the lesion-detectability cost of presentation processing in simulated for-processing mammograms: bit depth is free, the tone curve is not**|Rana Saad et.al.|[2612.01857](http://arxiv.org/abs/2612.01857)|<span class="null">—</span>|
+|**2026-12-01**|**A Sealed Benchmark for Forecasting Training-Recipe Gains at Small Scale**|Shengwei Zhang et.al.|[2612.01714](http://arxiv.org/abs/2612.01714)|<span class="null">—</span>|
+|**2026-12-01**|**A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders**|Ilya Kuleshov et.al.|[2612.01593](http://arxiv.org/abs/2612.01593)|<span class="null">—</span>|
+|**2026-12-01**|**Risk-Sensitive Asset Management with an Alpha-CIR Factor Model,**|Abdellatif Mariem et.al.|[2612.01455](http://arxiv.org/abs/2612.01455)|<span class="null">—</span>|
+|**2026-12-01**|**Self-Consistent Mixture Marginals for Lookahead Active Learning and Experimental Design**|Andreas Kirsch et.al.|[2612.01381](http://arxiv.org/abs/2612.01381)|<span class="null">—</span>|
+|**2026-12-01**|**Small RRAM, Large Network: A Small RRAM Crossbar Can Execute Large Neural Networks**|Wenhao Xing et.al.|[2612.01290](http://arxiv.org/abs/2612.01290)|<span class="null">—</span>|
+|**2026-12-01**|**MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation**|Jiayi Tan et.al.|[2612.01258](http://arxiv.org/abs/2612.01258)|<span class="null">—</span>|
+|**2026-12-01**|**MoK: A Mixture of Koopman Operators for Learning Visuomotor Policies**|Sujosh Nag et.al.|[2612.00968](http://arxiv.org/abs/2612.00968)|<span class="null">—</span>|
+|**2026-12-01**|**Thousandfold Faster Searches via Screened Multiplicative Matched Filtering**|Keisi Kacanja et.al.|[2612.00650](http://arxiv.org/abs/2612.00650)|**[link](https://github.com/sugwg/fast-matched-filter)**|
+|**2026-11-30**|**When Context Changes the Reading: Causal Audits of Document Transcription**|Hitansh Paliwal et.al.|[2612.00531](http://arxiv.org/abs/2612.00531)|<span class="null">—</span>|
+|**2026-11-30**|**Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data**|Vasyl Lyashkevych et.al.|[2612.00434](http://arxiv.org/abs/2612.00434)|<span class="null">—</span>|
 |**2026-11-30**|**DELTA: Online Disturbance Learning for Cross-Track Vehicle Dynamics Prediction in Autonomous Racing**|Niklas Holle et.al.|[2611.41687](http://arxiv.org/abs/2611.41687)|<span class="null">—</span>|
 |**2026-11-30**|**Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries**|Owais Aijaz et.al.|[2611.41565](http://arxiv.org/abs/2611.41565)|<span class="null">—</span>|
 |**2026-11-30**|**Sparse Spectral Precision Matrix Estimation for High-Dimensional Time Series**|Lili Wang et.al.|[2611.41520](http://arxiv.org/abs/2611.41520)|<span class="null">—</span>|
@@ -225,6 +240,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms**|Aleena Sultan et.al.|[2612.00094](http://arxiv.org/abs/2612.00094)|<span class="null">—</span>|
 |**2026-11-25**|**Predicting acute food crises and discovering actionable drivers with causal machine learning**|Mélissande Machefer et.al.|[2611.34629](http://arxiv.org/abs/2611.34629)|<span class="null">—</span>|
 |**2026-11-20**|**FairITR: Fairness-Aware Learning of Multicategory Individualized Treatment Rules**|Zeyu Chen et.al.|[2611.27894](http://arxiv.org/abs/2611.27894)|<span class="null">—</span>|
 |**2026-10-18**|**Evaluating Semantic Insensitivity in Financial Sentiment Analysis: Implications for Sustainable Financial Decision-Making**|Gabriela Cioboata et.al.|[2611.21653](http://arxiv.org/abs/2611.21653)|<span class="null">—</span>|
@@ -269,7 +285,7 @@ layout: default
 |**2026-11-28**|**Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems**|Naga Lakshmi Subha Pavan Kumar Ghantasala et.al.|[2611.38480](http://arxiv.org/abs/2611.38480)|<span class="null">—</span>|
 |**2026-11-26**|**Technological progress and innovation cascades in Watts-Strogatz networks**|Allan R. Vieira et.al.|[2611.36537](http://arxiv.org/abs/2611.36537)|<span class="null">—</span>|
 |**2026-11-25**|**Evaluating Prior Art Search with Large Language Models: Linguistic Complexity and Benchmark Challenges**|Renukswamy Chikkamath et.al.|[2611.35201](http://arxiv.org/abs/2611.35201)|<span class="null">—</span>|
-|**2026-10-29**|**Drift or Immaturity? Correcting for Maturity Matters, Learning a Young Cohort's Own Timing Rarely Helps**|Aaron Ontoyin Yin et.al.|[2611.34991](http://arxiv.org/abs/2611.34991)|**[link](https://github.com/Vela-Research/drift-or-immaturity)**|
+|**2026-11-30**|**Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps**|Aaron Ontoyin Yin et.al.|[2611.34991](http://arxiv.org/abs/2611.34991)|**[link](https://github.com/Vela-Research/drift-or-immaturity)**|
 |**2026-11-25**|**Can Large Language Models Estimate the Likely Technological Impact of Scientific Research? Evidence from Biotechnology**|Zhiyu Tao et.al.|[2611.34300](http://arxiv.org/abs/2611.34300)|<span class="null">—</span>|
 |**2026-11-23**|**Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study**|Sayed Amir Karim et.al.|[2611.31442](http://arxiv.org/abs/2611.31442)|**[link](https://github.com/pelloran-inc/pelloran-safety-lens)**|
 |**2026-11-18**|**Chemistry by Design (CbyD): A Machine-Readable Dataset of Expert-Curated Total Synthesis Routes**|Ryan E. Williams et.al.|[2611.24996](http://arxiv.org/abs/2611.24996)|<span class="null">—</span>|
