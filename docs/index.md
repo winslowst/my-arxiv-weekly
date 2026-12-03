@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.02</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.03</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,12 +18,13 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[33](./archive/2026/城市经济.md)|[173](./archive/2026/金融学.md)|[33](./archive/2026/AI与经济学.md)|[40](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[34](./archive/2026/城市经济.md)|[179](./archive/2026/金融学.md)|[33](./archive/2026/AI与经济学.md)|[40](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Nighttime light coactivation networks map coordinated urban growth worldwide**|Baiyue He et.al.|[2612.03318](http://arxiv.org/abs/2612.03318)|<span class="null">—</span>|
 |**2026-11-26**|**Universal power law and condensation of wealth or population in nonequilibrium exchange games**|Oleg A. Igoshin et.al.|[2611.36578](http://arxiv.org/abs/2611.36578)|<span class="null">—</span>|
 |**2026-11-25**|**Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces**|Alexis Comber et.al.|[2611.34214](http://arxiv.org/abs/2611.34214)|<span class="null">—</span>|
 |**2026-11-16**|**A Game of Throngs: How Spotlight Tourism Reshapes Local Economies**|Mafalda Batalha et.al.|[2611.21364](http://arxiv.org/abs/2611.21364)|<span class="null">—</span>|
@@ -62,6 +63,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching**|Guangyuan Dong et.al.|[2612.04324](http://arxiv.org/abs/2612.04324)|<span class="null">—</span>|
+|**2026-12-02**|**SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline**|Taewoon Kang et.al.|[2612.04175](http://arxiv.org/abs/2612.04175)|<span class="null">—</span>|
+|**2026-12-02**|**SparsePIM+: Accelerating SpMV on HBM-based PIM via logic-die accumulators with opportunistic TSV utilization**|Taewoon Kang et.al.|[2612.04170](http://arxiv.org/abs/2612.04170)|<span class="null">—</span>|
+|**2026-12-02**|**PhysTan: Physical Reference Geometry for Training-Free Few-Shot Multimodal 3D Anomaly Detection**|Ning Zhu et.al.|[2612.04157](http://arxiv.org/abs/2612.04157)|<span class="null">—</span>|
+|**2026-12-01**|**SnapRecall: Real-Time Video Understanding with Cumulative Memory Routing**|Minjoon Jung et.al.|[2612.02857](http://arxiv.org/abs/2612.02857)|<span class="null">—</span>|
+|**2026-11-30**|**An Evolutionary Computation Approach to Field-Calibrated N-Player Trust Games for Counterfactual Analysis**|Ruqiang Guo et.al.|[2612.02498](http://arxiv.org/abs/2612.02498)|<span class="null">—</span>|
 |**2026-12-01**|**Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United**|Luciano Juvinski et.al.|[2612.02245](http://arxiv.org/abs/2612.02245)|<span class="null">—</span>|
 |**2026-12-01**|**Evaluating and Improving Concept Prediction Models for Histopathological Discovery**|Julius Hense et.al.|[2612.02224](http://arxiv.org/abs/2612.02224)|**[link](https://github.com/microsoft/HistoConceptBench)**|
 |**2026-12-01**|**Debiased Cache Hierarchy: Revealing Class Structure and Source Activation in Visual Cache Models**|Haijian Lai et.al.|[2612.01984](http://arxiv.org/abs/2612.01984)|<span class="null">—</span>|
@@ -279,7 +286,7 @@ layout: default
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-11-30**|**Introduction to the book: Digital Labour in a Turbulent Era**|Paola Tubaro et.al.|[2611.40771](http://arxiv.org/abs/2611.40771)|<span class="null">—</span>|
-|**2026-11-30**|**The Patent Lottery: Generating a Structured Judgment Space from Single-Sample Examination**|Yehoon Jang et.al.|[2611.40504](http://arxiv.org/abs/2611.40504)|<span class="null">—</span>|
+|**2026-12-02**|**The Patent Lottery: Generating a Structured Judgment Space from Single-Sample Examination**|Yehoon Jang et.al.|[2611.40504](http://arxiv.org/abs/2611.40504)|<span class="null">—</span>|
 |**2026-11-28**|**Decoding Broadcast Control Information in the Starlink Ku-Band Downlink**|Haoyan Liu et.al.|[2611.38860](http://arxiv.org/abs/2611.38860)|<span class="null">—</span>|
 |**2026-11-28**|**Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background**|Bayram Cakir et.al.|[2611.38835](http://arxiv.org/abs/2611.38835)|<span class="null">—</span>|
 |**2026-11-28**|**Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems**|Naga Lakshmi Subha Pavan Kumar Ghantasala et.al.|[2611.38480](http://arxiv.org/abs/2611.38480)|<span class="null">—</span>|

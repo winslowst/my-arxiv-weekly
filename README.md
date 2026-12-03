@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,12 +22,13 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[33](./docs/archive/2026/城市经济.md)|[173](./docs/archive/2026/金融学.md)|[33](./docs/archive/2026/AI与经济学.md)|[40](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[34](./docs/archive/2026/城市经济.md)|[179](./docs/archive/2026/金融学.md)|[33](./docs/archive/2026/AI与经济学.md)|[40](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Nighttime light coactivation networks map coordinated urban growth worldwide**|Baiyue He et.al.|[2612.03318](http://arxiv.org/abs/2612.03318)|null|
 |**2026-11-26**|**Universal power law and condensation of wealth or population in nonequilibrium exchange games**|Oleg A. Igoshin et.al.|[2611.36578](http://arxiv.org/abs/2611.36578)|null|
 |**2026-11-25**|**Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces**|Alexis Comber et.al.|[2611.34214](http://arxiv.org/abs/2611.34214)|null|
 |**2026-11-16**|**A Game of Throngs: How Spotlight Tourism Reshapes Local Economies**|Mafalda Batalha et.al.|[2611.21364](http://arxiv.org/abs/2611.21364)|null|
@@ -62,12 +63,18 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching**|Guangyuan Dong et.al.|[2612.04324](http://arxiv.org/abs/2612.04324)|null|
+|**2026-12-02**|**SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline**|Taewoon Kang et.al.|[2612.04175](http://arxiv.org/abs/2612.04175)|null|
+|**2026-12-02**|**SparsePIM+: Accelerating SpMV on HBM-based PIM via logic-die accumulators with opportunistic TSV utilization**|Taewoon Kang et.al.|[2612.04170](http://arxiv.org/abs/2612.04170)|null|
+|**2026-12-02**|**PhysTan: Physical Reference Geometry for Training-Free Few-Shot Multimodal 3D Anomaly Detection**|Ning Zhu et.al.|[2612.04157](http://arxiv.org/abs/2612.04157)|null|
+|**2026-12-01**|**SnapRecall: Real-Time Video Understanding with Cumulative Memory Routing**|Minjoon Jung et.al.|[2612.02857](http://arxiv.org/abs/2612.02857)|null|
+|**2026-11-30**|**An Evolutionary Computation Approach to Field-Calibrated N-Player Trust Games for Counterfactual Analysis**|Ruqiang Guo et.al.|[2612.02498](http://arxiv.org/abs/2612.02498)|null|
 |**2026-12-01**|**Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United**|Luciano Juvinski et.al.|[2612.02245](http://arxiv.org/abs/2612.02245)|null|
 |**2026-12-01**|**Evaluating and Improving Concept Prediction Models for Histopathological Discovery**|Julius Hense et.al.|[2612.02224](http://arxiv.org/abs/2612.02224)|**[link](https://github.com/microsoft/HistoConceptBench)**|
 |**2026-12-01**|**Debiased Cache Hierarchy: Revealing Class Structure and Source Activation in Visual Cache Models**|Haijian Lai et.al.|[2612.01984](http://arxiv.org/abs/2612.01984)|null|
@@ -242,7 +249,7 @@
 |**2026-11-13**|**How Much Do Foundation Models Add to Gradient Boosting on Financial Event Sequences?**|Carlos Eduardo Martins Relvas et.al.|[2611.18914](http://arxiv.org/abs/2611.18914)|**[link](https://github.com/datarisk-io/fm-vs-gbdt-eval)**|
 |**2026-11-13**|**EventSpikeSeg: Memory-Aware Mixed-Signal Architecture for Event-Camera Spiking Segmentation**|Amir Mohammad Khadem Hosseini et.al.|[2611.18524](http://arxiv.org/abs/2611.18524)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -282,14 +289,14 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## 企业创新
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 |**2026-11-30**|**Introduction to the book: Digital Labour in a Turbulent Era**|Paola Tubaro et.al.|[2611.40771](http://arxiv.org/abs/2611.40771)|null|
-|**2026-11-30**|**The Patent Lottery: Generating a Structured Judgment Space from Single-Sample Examination**|Yehoon Jang et.al.|[2611.40504](http://arxiv.org/abs/2611.40504)|null|
+|**2026-12-02**|**The Patent Lottery: Generating a Structured Judgment Space from Single-Sample Examination**|Yehoon Jang et.al.|[2611.40504](http://arxiv.org/abs/2611.40504)|null|
 |**2026-11-28**|**Decoding Broadcast Control Information in the Starlink Ku-Band Downlink**|Haoyan Liu et.al.|[2611.38860](http://arxiv.org/abs/2611.38860)|null|
 |**2026-11-28**|**Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background**|Bayram Cakir et.al.|[2611.38835](http://arxiv.org/abs/2611.38835)|null|
 |**2026-11-28**|**Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems**|Naga Lakshmi Subha Pavan Kumar Ghantasala et.al.|[2611.38480](http://arxiv.org/abs/2611.38480)|null|
@@ -329,7 +336,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
