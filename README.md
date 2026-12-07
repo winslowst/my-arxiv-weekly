@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,7 +22,7 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[34](./docs/archive/2026/城市经济.md)|[198](./docs/archive/2026/金融学.md)|[34](./docs/archive/2026/AI与经济学.md)|[41](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[34](./docs/archive/2026/城市经济.md)|[198](./docs/archive/2026/金融学.md)|[35](./docs/archive/2026/AI与经济学.md)|[42](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
@@ -63,7 +63,7 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## 金融学
 
@@ -268,12 +268,13 @@
 |**2026-11-13**|**How Much Do Foundation Models Add to Gradient Boosting on Financial Event Sequences?**|Carlos Eduardo Martins Relvas et.al.|[2611.18914](http://arxiv.org/abs/2611.18914)|**[link](https://github.com/datarisk-io/fm-vs-gbdt-eval)**|
 |**2026-11-13**|**EventSpikeSeg: Memory-Aware Mixed-Signal Architecture for Event-Camera Spiking Segmentation**|Amir Mohammad Khadem Hosseini et.al.|[2611.18524](http://arxiv.org/abs/2611.18524)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## AI与经济学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**Assessing conditional average treatment effect estimates via matching**|Feipeng Liu et.al.|[2612.07036](http://arxiv.org/abs/2612.07036)|null|
 |**2026-11-30**|**Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms**|Aleena Sultan et.al.|[2612.00094](http://arxiv.org/abs/2612.00094)|null|
 |**2026-11-25**|**Predicting acute food crises and discovering actionable drivers with causal machine learning**|Mélissande Machefer et.al.|[2611.34629](http://arxiv.org/abs/2611.34629)|null|
 |**2026-11-20**|**FairITR: Fairness-Aware Learning of Multicategory Individualized Treatment Rules**|Zeyu Chen et.al.|[2611.27894](http://arxiv.org/abs/2611.27894)|null|
@@ -309,12 +310,13 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## 企业创新
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**Strategic Trial and Error in Innovation**|Fei Li et.al.|[2612.07875](http://arxiv.org/abs/2612.07875)|null|
 |**2026-12-02**|**Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework**|1-Rachel Hill et.al.|[2612.04711](http://arxiv.org/abs/2612.04711)|null|
 |**2026-11-30**|**Introduction to the book: Digital Labour in a Turbulent Era**|Paola Tubaro et.al.|[2611.40771](http://arxiv.org/abs/2611.40771)|null|
 |**2026-12-02**|**The Patent Lottery: Generating a Structured Judgment Space from Single-Sample Examination**|Yehoon Jang et.al.|[2611.40504](http://arxiv.org/abs/2611.40504)|null|
@@ -357,7 +359,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors

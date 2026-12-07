@@ -1,8 +1,9 @@
 ## AI与经济学 (2026)
-> 34 papers, [archive 2026](./README.md)
+> 35 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Assessing conditional average treatment effect estimates via matching**|Feipeng Liu et.al.|[2612.07036](http://arxiv.org/abs/2612.07036)|<span class="null">—</span>|
 |**2026-11-30**|**Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms**|Aleena Sultan et.al.|[2612.00094](http://arxiv.org/abs/2612.00094)|<span class="null">—</span>|
 |**2026-11-25**|**Predicting acute food crises and discovering actionable drivers with causal machine learning**|Mélissande Machefer et.al.|[2611.34629](http://arxiv.org/abs/2611.34629)|<span class="null">—</span>|
 |**2026-11-20**|**FairITR: Fairness-Aware Learning of Multicategory Individualized Treatment Rules**|Zeyu Chen et.al.|[2611.27894](http://arxiv.org/abs/2611.27894)|<span class="null">—</span>|

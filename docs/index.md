@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.06</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.07</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[34](./archive/2026/城市经济.md)|[198](./archive/2026/金融学.md)|[34](./archive/2026/AI与经济学.md)|[41](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[34](./archive/2026/城市经济.md)|[198](./archive/2026/金融学.md)|[35](./archive/2026/AI与经济学.md)|[42](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -266,6 +266,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Assessing conditional average treatment effect estimates via matching**|Feipeng Liu et.al.|[2612.07036](http://arxiv.org/abs/2612.07036)|<span class="null">—</span>|
 |**2026-11-30**|**Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms**|Aleena Sultan et.al.|[2612.00094](http://arxiv.org/abs/2612.00094)|<span class="null">—</span>|
 |**2026-11-25**|**Predicting acute food crises and discovering actionable drivers with causal machine learning**|Mélissande Machefer et.al.|[2611.34629](http://arxiv.org/abs/2611.34629)|<span class="null">—</span>|
 |**2026-11-20**|**FairITR: Fairness-Aware Learning of Multicategory Individualized Treatment Rules**|Zeyu Chen et.al.|[2611.27894](http://arxiv.org/abs/2611.27894)|<span class="null">—</span>|
@@ -305,6 +306,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Strategic Trial and Error in Innovation**|Fei Li et.al.|[2612.07875](http://arxiv.org/abs/2612.07875)|<span class="null">—</span>|
 |**2026-12-02**|**Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework**|1-Rachel Hill et.al.|[2612.04711](http://arxiv.org/abs/2612.04711)|<span class="null">—</span>|
 |**2026-11-30**|**Introduction to the book: Digital Labour in a Turbulent Era**|Paola Tubaro et.al.|[2611.40771](http://arxiv.org/abs/2611.40771)|<span class="null">—</span>|
 |**2026-12-02**|**The Patent Lottery: Generating a Structured Judgment Space from Single-Sample Examination**|Yehoon Jang et.al.|[2611.40504](http://arxiv.org/abs/2611.40504)|<span class="null">—</span>|
