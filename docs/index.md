@@ -24,7 +24,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-02**|**Nighttime light coactivation networks map coordinated urban growth worldwide**|Baiyue He et.al.|[2612.03318](http://arxiv.org/abs/2612.03318)|<span class="null">—</span>|
+|**2026-12-02**|**Nighttime light coactivation networks map coordinated urban growth worldwide**|Baiyue He et.al.|[2612.03318](http://arxiv.org/abs/2612.03318)|**[link](https://github.com/baiyueh/NTL-coactivation)**|
 |**2026-11-26**|**Universal power law and condensation of wealth or population in nonequilibrium exchange games**|Oleg A. Igoshin et.al.|[2611.36578](http://arxiv.org/abs/2611.36578)|<span class="null">—</span>|
 |**2026-11-25**|**Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces**|Alexis Comber et.al.|[2611.34214](http://arxiv.org/abs/2611.34214)|<span class="null">—</span>|
 |**2026-11-16**|**A Game of Throngs: How Spotlight Tourism Reshapes Local Economies**|Mafalda Batalha et.al.|[2611.21364](http://arxiv.org/abs/2611.21364)|<span class="null">—</span>|
@@ -76,7 +76,7 @@ layout: default
 |**2026-12-03**|**Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank**|Yihang Zhang et.al.|[2612.05081](http://arxiv.org/abs/2612.05081)|<span class="null">—</span>|
 |**2026-12-03**|**Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models**|Bibek Nagpal et.al.|[2612.05046](http://arxiv.org/abs/2612.05046)|<span class="null">—</span>|
 |**2026-12-03**|**Task-Oriented Variable-Rate DCVC-RT for Object Detection**|Dang Bui Dinh et.al.|[2612.04981](http://arxiv.org/abs/2612.04981)|<span class="null">—</span>|
-|**2026-12-03**|**Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters**|Xiang Ao et.al.|[2612.04974](http://arxiv.org/abs/2612.04974)|<span class="null">—</span>|
+|**2026-12-03**|**Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters**|Xiang Ao et.al.|[2612.04974](http://arxiv.org/abs/2612.04974)|**[link](https://github.com/borawhocodess/fm4sd)**|
 |**2026-12-03**|**Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus**|Tumendelger Lkhagvasuren et.al.|[2612.04867](http://arxiv.org/abs/2612.04867)|<span class="null">—</span>|
 |**2026-12-03**|**On the identification of the variation of the volatility process from European option prices**|Pu Ern Kow et.al.|[2612.04789](http://arxiv.org/abs/2612.04789)|<span class="null">—</span>|
 |**2026-12-03**|**Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks**|Pablo Rivas et.al.|[2612.04756](http://arxiv.org/abs/2612.04756)|<span class="null">—</span>|
@@ -86,7 +86,7 @@ layout: default
 |**2026-12-02**|**SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline**|Taewoon Kang et.al.|[2612.04175](http://arxiv.org/abs/2612.04175)|<span class="null">—</span>|
 |**2026-12-02**|**SparsePIM+: Accelerating SpMV on HBM-based PIM via logic-die accumulators with opportunistic TSV utilization**|Taewoon Kang et.al.|[2612.04170](http://arxiv.org/abs/2612.04170)|<span class="null">—</span>|
 |**2026-12-02**|**PhysTan: Physical Reference Geometry for Training-Free Few-Shot Multimodal 3D Anomaly Detection**|Ning Zhu et.al.|[2612.04157](http://arxiv.org/abs/2612.04157)|<span class="null">—</span>|
-|**2026-12-01**|**SnapRecall: Real-Time Video Understanding with Cumulative Memory Routing**|Minjoon Jung et.al.|[2612.02857](http://arxiv.org/abs/2612.02857)|<span class="null">—</span>|
+|**2026-12-01**|**SnapRecall: Real-Time Video Understanding with Cumulative Memory Routing**|Minjoon Jung et.al.|[2612.02857](http://arxiv.org/abs/2612.02857)|**[link](https://github.com/minjoong507/SnapRecall)**|
 |**2026-11-30**|**An Evolutionary Computation Approach to Field-Calibrated N-Player Trust Games for Counterfactual Analysis**|Ruqiang Guo et.al.|[2612.02498](http://arxiv.org/abs/2612.02498)|<span class="null">—</span>|
 |**2026-12-02**|**Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United**|Luciano Juvinski et.al.|[2612.02245](http://arxiv.org/abs/2612.02245)|<span class="null">—</span>|
 |**2026-12-01**|**Evaluating and Improving Concept Prediction Models for Histopathological Discovery**|Julius Hense et.al.|[2612.02224](http://arxiv.org/abs/2612.02224)|**[link](https://github.com/microsoft/HistoConceptBench)**|
@@ -106,10 +106,10 @@ layout: default
 |**2026-11-30**|**DELTA: Online Disturbance Learning for Cross-Track Vehicle Dynamics Prediction in Autonomous Racing**|Niklas Holle et.al.|[2611.41687](http://arxiv.org/abs/2611.41687)|<span class="null">—</span>|
 |**2026-11-30**|**Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries**|Owais Aijaz et.al.|[2611.41565](http://arxiv.org/abs/2611.41565)|<span class="null">—</span>|
 |**2026-11-30**|**Sparse Spectral Precision Matrix Estimation for High-Dimensional Time Series**|Lili Wang et.al.|[2611.41520](http://arxiv.org/abs/2611.41520)|<span class="null">—</span>|
-|**2026-11-30**|**Programmatic Multimodal Memory: Learning to Read Long Videos with Code**|Xuanming Shang et.al.|[2611.41408](http://arxiv.org/abs/2611.41408)|<span class="null">—</span>|
+|**2026-11-30**|**Programmatic Multimodal Memory: Learning to Read Long Videos with Code**|Xuanming Shang et.al.|[2611.41408](http://arxiv.org/abs/2611.41408)|**[link](https://github.com/Shadow-Weave/PMM)**|
 |**2026-11-30**|**The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold**|Peng Liu et.al.|[2611.41373](http://arxiv.org/abs/2611.41373)|<span class="null">—</span>|
 |**2026-11-30**|**Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening**|Qian'ang Mao et.al.|[2611.41303](http://arxiv.org/abs/2611.41303)|<span class="null">—</span>|
-|**2026-11-30**|**Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds**|Anbang Wang et.al.|[2611.41277](http://arxiv.org/abs/2611.41277)|<span class="null">—</span>|
+|**2026-11-30**|**Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds**|Anbang Wang et.al.|[2611.41277](http://arxiv.org/abs/2611.41277)|**[link](https://github.com/Aawangas/ref-renderer)**|
 |**2026-11-30**|**An Explicit Distributional Representation for the SABR Model via Explosive Diffusions**|Michał Barski et.al.|[2611.40813](http://arxiv.org/abs/2611.40813)|<span class="null">—</span>|
 |**2026-11-30**|**CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation**|Daewon Gwak et.al.|[2611.40811](http://arxiv.org/abs/2611.40811)|<span class="null">—</span>|
 |**2026-11-30**|**ABLE: Anchor-Based Linear Equivalence for Reconstructing DRAM Address Mappings**|Jiajie Wen et.al.|[2611.40493](http://arxiv.org/abs/2611.40493)|<span class="null">—</span>|
@@ -142,7 +142,7 @@ layout: default
 |**2026-11-27**|**Lightweight Tool Probing: Showing LLM Agents What Their Tools Return**|Yuchen Mao et.al.|[2611.36974](http://arxiv.org/abs/2611.36974)|<span class="null">—</span>|
 |**2026-11-27**|**G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning**|Jue Hou et.al.|[2611.36935](http://arxiv.org/abs/2611.36935)|**[link](https://github.com/XMUDeepLIT/G-Skill)**|
 |**2026-11-27**|**Links Are Not Enough: Higher-Order Structure and Bargaining over Coherent Agreements**|Tomohiro Uchiyama et.al.|[2611.36900](http://arxiv.org/abs/2611.36900)|<span class="null">—</span>|
-|**2026-11-26**|**MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution**|Litong Liu et.al.|[2611.36706](http://arxiv.org/abs/2611.36706)|<span class="null">—</span>|
+|**2026-11-26**|**MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution**|Litong Liu et.al.|[2611.36706](http://arxiv.org/abs/2611.36706)|**[link](https://github.com/Litong-Liu/MemRSI)**|
 |**2026-11-26**|**A Bayesian scale-mixture power-asymmetric model for quantile regression with an application to tail-risk forecasting**|Nikita Rawat et.al.|[2611.36600](http://arxiv.org/abs/2611.36600)|<span class="null">—</span>|
 |**2026-11-26**|**From a Billion Poses to One: Global Registration of 2D Histology to MRI Volumes**|Stefan Brandstätter et.al.|[2611.36553](http://arxiv.org/abs/2611.36553)|<span class="null">—</span>|
 |**2026-11-26**|**Innovation, Liquidity and Banks**|Gerasimos Lianos et.al.|[2611.36268](http://arxiv.org/abs/2611.36268)|<span class="null">—</span>|
@@ -275,11 +275,11 @@ layout: default
 |**2026-11-13**|**Algorithmic Opacity as a Principal-Agent Problem**|Ignacio Cofone et.al.|[2611.17980](http://arxiv.org/abs/2611.17980)|<span class="null">—</span>|
 |**2026-11-11**|**Winter wheat improves soil carbon sequestration with reduced gains in warmer climates**|Georgios Giannarakis et.al.|[2611.15232](http://arxiv.org/abs/2611.15232)|<span class="null">—</span>|
 |**2026-11-08**|**Causal Machine Learning for Multilevel Studies with Unmeasured Cluster-Level Covariates via Variational Autoencoders**|Youmi Suk et.al.|[2611.11483](http://arxiv.org/abs/2611.11483)|<span class="null">—</span>|
-|**2026-12-03**|**Mechanism-Implementation Divergence in a Deployed LLM Agent Economy**|Lei Zhenbing et.al.|[2611.09445](http://arxiv.org/abs/2611.09445)|<span class="null">—</span>|
+|**2026-12-03**|**Mechanism-Implementation Divergence in a Deployed LLM Agent Economy**|Lei Zhenbing et.al.|[2611.09445](http://arxiv.org/abs/2611.09445)|**[link](https://github.com/tianzizhiming-svg/agentbridge)**|
 |**2026-11-06**|**Uniqueness-Aware Feature Engineering for Representing Humans in Algorithmic Decision Making**|Theresa Elstner et.al.|[2611.09403](http://arxiv.org/abs/2611.09403)|<span class="null">—</span>|
 |**2026-11-03**|**Palimpsestic Accountability in the US Federal AI Inventories**|Dipto Das et.al.|[2611.04153](http://arxiv.org/abs/2611.04153)|<span class="null">—</span>|
 |**2026-10-25**|**Resolving the Mobility-Equity-Emissions Trilemma: A Causal Machine Learning Framework for Dynamic Tolling Policy**|Christian Mulomba Mukendi et.al.|[2610.33994](http://arxiv.org/abs/2610.33994)|<span class="null">—</span>|
-|**2026-10-12**|**4Cast Lab: Open-Source App for Machine Learning & Statistical Analysis**|Periklis Gogas et.al.|[2610.16800](http://arxiv.org/abs/2610.16800)|<span class="null">—</span>|
+|**2026-10-12**|**4Cast Lab: Open-Source App for Machine Learning & Statistical Analysis**|Periklis Gogas et.al.|[2610.16800](http://arxiv.org/abs/2610.16800)|**[link](https://github.com/PerryGogas/4Cast-Lab)**|
 |**2026-10-10**|**Algorithmic Fairness Over Time: Advances & Prospects**|Miriam Rateike et.al.|[2610.15015](http://arxiv.org/abs/2610.15015)|<span class="null">—</span>|
 |**2026-10-07**|**A Distributed Accelerated Preconditioned ADMM for Solving Quadratically Regularized Optimal Transport on Bipartite Graphs**|Jiayi Zhu et.al.|[2610.09512](http://arxiv.org/abs/2610.09512)|<span class="null">—</span>|
 |**2026-09-24**|**An End-to-End Pipeline for Causal ML with Continuous Treatments: An Application to Financial Decision Making**|Javier Moral Hernández et.al.|[2609.30396](http://arxiv.org/abs/2609.30396)|**[link](https://github.com/javiermoralh/causal-pipeline)**|

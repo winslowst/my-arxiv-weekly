@@ -12,11 +12,11 @@
 |**2026-11-13**|**Algorithmic Opacity as a Principal-Agent Problem**|Ignacio Cofone et.al.|[2611.17980](http://arxiv.org/abs/2611.17980)|<span class="null">—</span>|
 |**2026-11-11**|**Winter wheat improves soil carbon sequestration with reduced gains in warmer climates**|Georgios Giannarakis et.al.|[2611.15232](http://arxiv.org/abs/2611.15232)|<span class="null">—</span>|
 |**2026-11-08**|**Causal Machine Learning for Multilevel Studies with Unmeasured Cluster-Level Covariates via Variational Autoencoders**|Youmi Suk et.al.|[2611.11483](http://arxiv.org/abs/2611.11483)|<span class="null">—</span>|
-|**2026-12-03**|**Mechanism-Implementation Divergence in a Deployed LLM Agent Economy**|Lei Zhenbing et.al.|[2611.09445](http://arxiv.org/abs/2611.09445)|<span class="null">—</span>|
+|**2026-12-03**|**Mechanism-Implementation Divergence in a Deployed LLM Agent Economy**|Lei Zhenbing et.al.|[2611.09445](http://arxiv.org/abs/2611.09445)|**[link](https://github.com/tianzizhiming-svg/agentbridge)**|
 |**2026-11-06**|**Uniqueness-Aware Feature Engineering for Representing Humans in Algorithmic Decision Making**|Theresa Elstner et.al.|[2611.09403](http://arxiv.org/abs/2611.09403)|<span class="null">—</span>|
 |**2026-11-03**|**Palimpsestic Accountability in the US Federal AI Inventories**|Dipto Das et.al.|[2611.04153](http://arxiv.org/abs/2611.04153)|<span class="null">—</span>|
 |**2026-10-25**|**Resolving the Mobility-Equity-Emissions Trilemma: A Causal Machine Learning Framework for Dynamic Tolling Policy**|Christian Mulomba Mukendi et.al.|[2610.33994](http://arxiv.org/abs/2610.33994)|<span class="null">—</span>|
-|**2026-10-12**|**4Cast Lab: Open-Source App for Machine Learning & Statistical Analysis**|Periklis Gogas et.al.|[2610.16800](http://arxiv.org/abs/2610.16800)|<span class="null">—</span>|
+|**2026-10-12**|**4Cast Lab: Open-Source App for Machine Learning & Statistical Analysis**|Periklis Gogas et.al.|[2610.16800](http://arxiv.org/abs/2610.16800)|**[link](https://github.com/PerryGogas/4Cast-Lab)**|
 |**2026-10-10**|**Algorithmic Fairness Over Time: Advances & Prospects**|Miriam Rateike et.al.|[2610.15015](http://arxiv.org/abs/2610.15015)|<span class="null">—</span>|
 |**2026-10-07**|**A Distributed Accelerated Preconditioned ADMM for Solving Quadratically Regularized Optimal Transport on Bipartite Graphs**|Jiayi Zhu et.al.|[2610.09512](http://arxiv.org/abs/2610.09512)|<span class="null">—</span>|
 |**2026-09-24**|**An End-to-End Pipeline for Causal ML with Continuous Treatments: An Application to Financial Decision Making**|Javier Moral Hernández et.al.|[2609.30396](http://arxiv.org/abs/2609.30396)|**[link](https://github.com/javiermoralh/causal-pipeline)**|
