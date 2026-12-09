@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,13 +22,13 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[34](./docs/archive/2026/城市经济.md)|[228](./docs/archive/2026/金融学.md)|[35](./docs/archive/2026/AI与经济学.md)|[45](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[34](./docs/archive/2026/城市经济.md)|[240](./docs/archive/2026/金融学.md)|[35](./docs/archive/2026/AI与经济学.md)|[47](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-02**|**Nighttime light coactivation networks map coordinated urban growth worldwide**|Baiyue He et.al.|[2612.03318](http://arxiv.org/abs/2612.03318)|**[link](https://github.com/baiyueh/NTL-coactivation)**|
+|**2026-12-02**|**Nighttime light coactivation networks map coordinated urban growth worldwide**|Baiyue He et.al.|[2612.03318](http://arxiv.org/abs/2612.03318)|null|
 |**2026-11-26**|**Universal power law and condensation of wealth or population in nonequilibrium exchange games**|Oleg A. Igoshin et.al.|[2611.36578](http://arxiv.org/abs/2611.36578)|null|
 |**2026-11-25**|**Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces**|Alexis Comber et.al.|[2611.34214](http://arxiv.org/abs/2611.34214)|null|
 |**2026-11-16**|**A Game of Throngs: How Spotlight Tourism Reshapes Local Economies**|Mafalda Batalha et.al.|[2611.21364](http://arxiv.org/abs/2611.21364)|null|
@@ -63,12 +63,24 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**Hidden evaluation choices in high-resolution anomaly localization**|Tinon Turja Majumder et.al.|[2612.13523](http://arxiv.org/abs/2612.13523)|**[link](https://github.com/Tinonturja/raw-fabrid-study)**|
+|**2026-12-08**|**The Fundamental Matrix: Diversification, the Square-Root Formula, and Manifolds of Constant Risk**|Christiane Scholl et.al.|[2612.13479](http://arxiv.org/abs/2612.13479)|null|
+|**2026-12-08**|**Kružkov-Entropy Training of Unsupervised Neural Finite-Volume Solvers for Scalar Conservation Laws**|Abdessamad El-Kabid et.al.|[2612.13344](http://arxiv.org/abs/2612.13344)|null|
+|**2026-12-08**|**Availability-Adaptive Scheduling for Collaborative Edge Domain Adaptation under Intermittent Participation**|Stefan Behfar et.al.|[2612.13278](http://arxiv.org/abs/2612.13278)|null|
+|**2026-12-08**|**EnMem: Experience as Intuitive Encoder Memory**|Tianyi Li et.al.|[2612.13219](http://arxiv.org/abs/2612.13219)|null|
+|**2026-12-08**|**What Really Matters in Zero-Shot Image Captioning?**|Giacomo Pacini et.al.|[2612.12973](http://arxiv.org/abs/2612.12973)|null|
+|**2026-12-08**|**RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation**|Deshu Chen et.al.|[2612.12668](http://arxiv.org/abs/2612.12668)|null|
+|**2026-12-08**|**Reimagining National Entrance Examinations: A Technology-Based Architecture for Secure, Fair and Resilient Examinations**|Bijendra Nath Jain et.al.|[2612.12534](http://arxiv.org/abs/2612.12534)|null|
+|**2026-12-08**|**Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation**|Minwei Zhao et.al.|[2612.12496](http://arxiv.org/abs/2612.12496)|null|
+|**2026-12-08**|**Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection**|Yichun Wang et.al.|[2612.12423](http://arxiv.org/abs/2612.12423)|null|
+|**2026-12-07**|**GREENBURST Single-Pulse Census of 87 Galactic Millisecond Pulsars**|S. Tabassum et.al.|[2612.12171](http://arxiv.org/abs/2612.12171)|null|
+|**2026-12-07**|**Flocking and non-reciprocity from the semiclassical limit of monitored quantum systems**|Sumilan Banerjee et.al.|[2612.11919](http://arxiv.org/abs/2612.11919)|null|
 |**2026-12-07**|**QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution**|Yueyang Li et.al.|[2612.11670](http://arxiv.org/abs/2612.11670)|null|
 |**2026-12-07**|**PhysConSR: Learning Fast Differentiable Physically-Informed Continuous Medical Super-Resolution via 2D Gaussians**|Zhifeng Wang et.al.|[2612.11417](http://arxiv.org/abs/2612.11417)|null|
 |**2026-12-07**|**Measuring Change in Income Inequality: An Axiomatic Approach with Applications to Europe and USA**|Reza Hajargasht et.al.|[2612.11318](http://arxiv.org/abs/2612.11318)|null|
@@ -257,22 +269,10 @@
 |**2026-11-18**|**Persistent Identity in Person Tracking: Online Enrollment and Registered Recognition**|Ratha Siv et.al.|[2611.25283](http://arxiv.org/abs/2611.25283)|null|
 |**2026-11-18**|**Subsolar neutron star-black hole binaries from collapsars: Gravitational waveform models and detectability in current searches**|Vishal Baibhav et.al.|[2611.25040](http://arxiv.org/abs/2611.25040)|null|
 |**2026-11-18**|**PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration**|Zhaocheng Yu et.al.|[2611.24915](http://arxiv.org/abs/2611.24915)|null|
-|**2026-11-18**|**Efficient search for microlensed gravitational-wave signals with matched filtering and a two-image statistic**|Soumen Roy et.al.|[2611.24895](http://arxiv.org/abs/2611.24895)|null|
-|**2026-11-18**|**Hurst Exponent Estimation with Quantum Wavelets**|Brani Vidakovic et.al.|[2611.24882](http://arxiv.org/abs/2611.24882)|null|
-|**2026-11-18**|**Hierarchical Traffic Engineering for Scalable Software-Defined Satellite Networks**|Mohamed Khiari et.al.|[2611.24777](http://arxiv.org/abs/2611.24777)|null|
-|**2026-11-18**|**Scalable Non-Parametric Bayesian Inference of Free Energy Landscapes and Emission Functions from Observations**|Eliane Briand et.al.|[2611.24678](http://arxiv.org/abs/2611.24678)|null|
-|**2026-11-18**|**Metadata-Driven AI: An Architectural Pattern for Sustainable Data Analysis with LLMs**|Renaud Pawlak et.al.|[2611.24661](http://arxiv.org/abs/2611.24661)|null|
-|**2026-11-18**|**Hardware Acceleration of Vision-Language-Action Models with Weight Precision Rising over the Flow Steps**|Robin Geens et.al.|[2611.24234](http://arxiv.org/abs/2611.24234)|null|
-|**2026-11-18**|**A Capability Framework for Evaluating Agentic AI Platforms in Regulated Enterprises**|Abbas Raza Ali et.al.|[2611.24039](http://arxiv.org/abs/2611.24039)|null|
-|**2026-11-18**|**SWIFT: Slow World, Instant Freshness, and Timely Action for Asynchronous Autonomous Driving**|Jiazhe Wang et.al.|[2611.23813](http://arxiv.org/abs/2611.23813)|null|
-|**2026-11-18**|**GramStatTexNet: Efficient, Interpretable, and Neuro-Inspired Texture Analysis-by-Synthesis**|Vasha DuTell et.al.|[2611.23755](http://arxiv.org/abs/2611.23755)|null|
-|**2026-11-17**|**Can LLMs Understand What They Predict? Evaluating Latent Causal Structure Inference in Financial Markets**|Yixiang Zheng et.al.|[2611.23533](http://arxiv.org/abs/2611.23533)|null|
-|**2026-11-17**|**FrameRouter: Frame Budget Routing for Long-Video Understanding on Video-MME-v2 and Beyond**|Bingjun Luo et.al.|[2611.23055](http://arxiv.org/abs/2611.23055)|**[link](https://github.com/bingjunluo/FrameRouter)**|
-|**2026-11-17**|**Dissecting the GPU Load/Store Unit and Exposing Its Security Risks**|Wenbo Han et.al.|[2611.23022](http://arxiv.org/abs/2611.23022)|null|
 
-> Showing the latest 200 of 228 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 240 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -287,7 +287,7 @@
 |**2026-11-13**|**Algorithmic Opacity as a Principal-Agent Problem**|Ignacio Cofone et.al.|[2611.17980](http://arxiv.org/abs/2611.17980)|null|
 |**2026-11-11**|**Winter wheat improves soil carbon sequestration with reduced gains in warmer climates**|Georgios Giannarakis et.al.|[2611.15232](http://arxiv.org/abs/2611.15232)|null|
 |**2026-11-08**|**Causal Machine Learning for Multilevel Studies with Unmeasured Cluster-Level Covariates via Variational Autoencoders**|Youmi Suk et.al.|[2611.11483](http://arxiv.org/abs/2611.11483)|null|
-|**2026-12-03**|**Mechanism-Implementation Divergence in a Deployed LLM Agent Economy**|Lei Zhenbing et.al.|[2611.09445](http://arxiv.org/abs/2611.09445)|**[link](https://github.com/tianzizhiming-svg/agentbridge)**|
+|**2026-12-03**|**Mechanism-Implementation Divergence in a Deployed LLM Agent Economy**|Lei Zhenbing et.al.|[2611.09445](http://arxiv.org/abs/2611.09445)|null|
 |**2026-11-06**|**Uniqueness-Aware Feature Engineering for Representing Humans in Algorithmic Decision Making**|Theresa Elstner et.al.|[2611.09403](http://arxiv.org/abs/2611.09403)|null|
 |**2026-11-03**|**Palimpsestic Accountability in the US Federal AI Inventories**|Dipto Das et.al.|[2611.04153](http://arxiv.org/abs/2611.04153)|null|
 |**2026-10-25**|**Resolving the Mobility-Equity-Emissions Trilemma: A Causal Machine Learning Framework for Dynamic Tolling Policy**|Christian Mulomba Mukendi et.al.|[2610.33994](http://arxiv.org/abs/2610.33994)|null|
@@ -314,12 +314,14 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 ## 企业创新
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale**|Nicola Cogotti et.al.|[2612.13449](http://arxiv.org/abs/2612.13449)|null|
+|**2026-12-08**|**Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities**|Théo A. Neukomm et.al.|[2612.12524](http://arxiv.org/abs/2612.12524)|null|
 |**2026-12-06**|**gTrex: Making LLM Extractions Auditable. Compliance-Grade Provenance with Five Levels of Grounding and Guarded Repair**|A. Orhun Gun et.al.|[2612.09958](http://arxiv.org/abs/2612.09958)|null|
 |**2026-12-06**|**High-impact technologies build on improbable discoveries that science discounts**|Dawoon Jeong et.al.|[2612.09333](http://arxiv.org/abs/2612.09333)|null|
 |**2026-12-05**|**Arrow as Anchor: Inductive-Bias Guided Reaction Parsing for Chemical Diagrams**|Zezhong Wu et.al.|[2612.09038](http://arxiv.org/abs/2612.09038)|**[link](https://github.com/ZroneWu/A3RP-Code)**|
@@ -366,7 +368,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
