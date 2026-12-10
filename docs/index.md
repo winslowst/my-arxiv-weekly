@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.09</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.10</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[34](./archive/2026/城市经济.md)|[240](./archive/2026/金融学.md)|[35](./archive/2026/AI与经济学.md)|[47](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[34](./archive/2026/城市经济.md)|[253](./archive/2026/金融学.md)|[35](./archive/2026/AI与经济学.md)|[49](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -63,6 +63,19 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|**[link](https://github.com/Zeyu-Xiao/contextdepth)**|
+|**2026-12-09**|**Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs**|Matthew Sharp et.al.|[2612.15240](http://arxiv.org/abs/2612.15240)|<span class="null">—</span>|
+|**2026-12-09**|**KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs**|Zhuoran Li et.al.|[2612.15049](http://arxiv.org/abs/2612.15049)|<span class="null">—</span>|
+|**2026-12-09**|**OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision**|Shuochen Liu et.al.|[2612.14993](http://arxiv.org/abs/2612.14993)|<span class="null">—</span>|
+|**2026-12-09**|**A modal model of the 1547 Alessandro Trasuntino harpsichord: measurement, numerical design and validation**|Michele Ducceschi et.al.|[2612.14918](http://arxiv.org/abs/2612.14918)|<span class="null">—</span>|
+|**2026-12-09**|**AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages**|Thanni Adewuyi et.al.|[2612.14539](http://arxiv.org/abs/2612.14539)|<span class="null">—</span>|
+|**2026-12-09**|**PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation**|Mingjie Han et.al.|[2612.14496](http://arxiv.org/abs/2612.14496)|<span class="null">—</span>|
+|**2026-12-09**|**Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries**|Tharindu Fernando et.al.|[2612.14314](http://arxiv.org/abs/2612.14314)|<span class="null">—</span>|
+|**2026-12-09**|**Understanding Stablecoin Depegging through Role-Aware Fund Flow Analysis**|Yuexin Xiang et.al.|[2612.14298](http://arxiv.org/abs/2612.14298)|<span class="null">—</span>|
+|**2026-12-09**|**Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks**|Khalid Shaikh et.al.|[2612.14239](http://arxiv.org/abs/2612.14239)|<span class="null">—</span>|
+|**2026-12-09**|**EvoMAN: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion**|Enlong Wang et.al.|[2612.14183](http://arxiv.org/abs/2612.14183)|<span class="null">—</span>|
+|**2026-12-09**|**Preserving Task Principles in Recursive Self-Play**|Runsheng Yu et.al.|[2612.14114](http://arxiv.org/abs/2612.14114)|<span class="null">—</span>|
+|**2026-12-08**|**Cheaper Clifford+ $T$ rotation synthesis with improved catalysts**|Danial Motlagh et.al.|[2612.13839](http://arxiv.org/abs/2612.13839)|<span class="null">—</span>|
 |**2026-12-08**|**Hidden evaluation choices in high-resolution anomaly localization**|Tinon Turja Majumder et.al.|[2612.13523](http://arxiv.org/abs/2612.13523)|**[link](https://github.com/Tinonturja/raw-fabrid-study)**|
 |**2026-12-08**|**The Fundamental Matrix: Diversification, the Square-Root Formula, and Manifolds of Constant Risk**|Christiane Scholl et.al.|[2612.13479](http://arxiv.org/abs/2612.13479)|<span class="null">—</span>|
 |**2026-12-08**|**Kružkov-Entropy Training of Unsupervised Neural Finite-Volume Solvers for Scalar Conservation Laws**|Abdessamad El-Kabid et.al.|[2612.13344](http://arxiv.org/abs/2612.13344)|<span class="null">—</span>|
@@ -71,7 +84,7 @@ layout: default
 |**2026-12-08**|**What Really Matters in Zero-Shot Image Captioning?**|Giacomo Pacini et.al.|[2612.12973](http://arxiv.org/abs/2612.12973)|<span class="null">—</span>|
 |**2026-12-08**|**RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation**|Deshu Chen et.al.|[2612.12668](http://arxiv.org/abs/2612.12668)|<span class="null">—</span>|
 |**2026-12-08**|**Reimagining National Entrance Examinations: A Technology-Based Architecture for Secure, Fair and Resilient Examinations**|Bijendra Nath Jain et.al.|[2612.12534](http://arxiv.org/abs/2612.12534)|<span class="null">—</span>|
-|**2026-12-08**|**Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation**|Minwei Zhao et.al.|[2612.12496](http://arxiv.org/abs/2612.12496)|<span class="null">—</span>|
+|**2026-12-09**|**Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation**|Minwei Zhao et.al.|[2612.12496](http://arxiv.org/abs/2612.12496)|<span class="null">—</span>|
 |**2026-12-08**|**Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection**|Yichun Wang et.al.|[2612.12423](http://arxiv.org/abs/2612.12423)|<span class="null">—</span>|
 |**2026-12-07**|**GREENBURST Single-Pulse Census of 87 Galactic Millisecond Pulsars**|S. Tabassum et.al.|[2612.12171](http://arxiv.org/abs/2612.12171)|<span class="null">—</span>|
 |**2026-12-07**|**Flocking and non-reciprocity from the semiclassical limit of monitored quantum systems**|Sumilan Banerjee et.al.|[2612.11919](http://arxiv.org/abs/2612.11919)|<span class="null">—</span>|
@@ -250,21 +263,8 @@ layout: default
 |**2026-11-19**|**Held-to-Maturity Accounting: Hidden Losses and Systemic Fragility**|Dongxu Li et.al.|[2611.26700](http://arxiv.org/abs/2611.26700)|<span class="null">—</span>|
 |**2026-11-19**|**The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models**|Md. Abdullah Al Zami et.al.|[2611.26545](http://arxiv.org/abs/2611.26545)|<span class="null">—</span>|
 |**2026-11-19**|**A Three-Factor Hull-White Scenario Generator for Macro-Financial Stress Forecasting**|Ahmad Qadi et.al.|[2611.26200](http://arxiv.org/abs/2611.26200)|<span class="null">—</span>|
-|**2026-11-19**|**Stablecoin Runs as Safe-Asset Stress Signals: Episode-Level Evidence for Central Bank Surveillance**|Ahmad Qadi et.al.|[2611.26180](http://arxiv.org/abs/2611.26180)|<span class="null">—</span>|
-|**2026-11-19**|**Measuring climate credibility? Talk, emissions, and corporate debt composition**|Georgios Chortareas et.al.|[2611.25951](http://arxiv.org/abs/2611.25951)|<span class="null">—</span>|
-|**2026-11-19**|**Neckpinches in a Positively Curved Market: Ricci Flow with Surgery on the Nikkei-225**|Siddharta Laloux et.al.|[2611.25860](http://arxiv.org/abs/2611.25860)|<span class="null">—</span>|
-|**2026-11-19**|**Interpretable Prototype-Conditioned Adaptation for Weather Forecasting**|Zhixuan Li et.al.|[2611.25848](http://arxiv.org/abs/2611.25848)|<span class="null">—</span>|
-|**2026-11-19**|**Mitigating Row Buffer Contention Through Multiple Row Buffer (MRB) DRAM**|K Chitra et.al.|[2611.25714](http://arxiv.org/abs/2611.25714)|<span class="null">—</span>|
-|**2026-11-19**|**Lightweight Low-Frequency Non-Intrusive Load Monitoring via Karhunen-Loève Feature Distillation and Temporal Convolutional Networks**|Sanka Peeris et.al.|[2611.25678](http://arxiv.org/abs/2611.25678)|<span class="null">—</span>|
-|**2026-11-19**|**Tenon: A Unified Programming Framework for Retargetable PIM Compilation**|Niansong Zhang et.al.|[2611.25636](http://arxiv.org/abs/2611.25636)|<span class="null">—</span>|
-|**2026-11-19**|**FlashX: Scaling Robotic Experience Reuse for Embodied Agents with CBA-Based NAND Flash**|Yuseon Choi et.al.|[2611.25580](http://arxiv.org/abs/2611.25580)|<span class="null">—</span>|
-|**2026-11-19**|**Adaptive Tests of Pricing Restrictions with Observed and Latent Factors**|Anlin Liu et.al.|[2611.25549](http://arxiv.org/abs/2611.25549)|<span class="null">—</span>|
-|**2026-11-19**|**AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?**|Sanjari Srivastava et.al.|[2611.25360](http://arxiv.org/abs/2611.25360)|**[link](https://github.com/sanjari-orb/appsci-bench)**|
-|**2026-11-18**|**Persistent Identity in Person Tracking: Online Enrollment and Registered Recognition**|Ratha Siv et.al.|[2611.25283](http://arxiv.org/abs/2611.25283)|<span class="null">—</span>|
-|**2026-11-18**|**Subsolar neutron star-black hole binaries from collapsars: Gravitational waveform models and detectability in current searches**|Vishal Baibhav et.al.|[2611.25040](http://arxiv.org/abs/2611.25040)|<span class="null">—</span>|
-|**2026-11-18**|**PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration**|Zhaocheng Yu et.al.|[2611.24915](http://arxiv.org/abs/2611.24915)|<span class="null">—</span>|
 
-> Showing the latest 200 of 240 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 253 papers, see the [archive](#archive) for all.
 
 <h2 id="ai与经济学">AI与经济学</h2>
 
@@ -310,6 +310,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice**|Inhyuk Cho et.al.|[2612.15137](http://arxiv.org/abs/2612.15137)|<span class="null">—</span>|
+|**2026-12-09**|**Learning-Free Attribute Hypergraphs for Relational Retrieval**|Tsuyoshi Yamashita et.al.|[2612.15128](http://arxiv.org/abs/2612.15128)|<span class="null">—</span>|
 |**2026-12-08**|**Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale**|Nicola Cogotti et.al.|[2612.13449](http://arxiv.org/abs/2612.13449)|<span class="null">—</span>|
 |**2026-12-08**|**Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities**|Théo A. Neukomm et.al.|[2612.12524](http://arxiv.org/abs/2612.12524)|<span class="null">—</span>|
 |**2026-12-06**|**gTrex: Making LLM Extractions Auditable. Compliance-Grade Provenance with Five Levels of Grounding and Guarded Repair**|A. Orhun Gun et.al.|[2612.09958](http://arxiv.org/abs/2612.09958)|<span class="null">—</span>|
