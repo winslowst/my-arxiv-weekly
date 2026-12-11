@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,7 +22,7 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[34](./docs/archive/2026/城市经济.md)|[253](./docs/archive/2026/金融学.md)|[35](./docs/archive/2026/AI与经济学.md)|[49](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[34](./docs/archive/2026/城市经济.md)|[265](./docs/archive/2026/金融学.md)|[37](./docs/archive/2026/AI与经济学.md)|[50](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
@@ -63,12 +63,24 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection**|Zicong Chen et.al.|[2612.16943](http://arxiv.org/abs/2612.16943)|**[link](https://github.com/snowgoose1975/Few-Shot-Industrial-Visual-Anomaly-Detection)**|
+|**2026-12-10**|**PhAIL: Real-Robot Policy Benchmarking from First Principles**|Sergey Arkhangelskiy et.al.|[2612.16633](http://arxiv.org/abs/2612.16633)|null|
+|**2026-12-10**|**Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models**|Tao Han et.al.|[2612.16507](http://arxiv.org/abs/2612.16507)|null|
+|**2026-12-10**|**HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates**|Qifei Wu et.al.|[2612.16354](http://arxiv.org/abs/2612.16354)|null|
+|**2026-12-10**|**Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation**|Kuo Lin et.al.|[2612.16281](http://arxiv.org/abs/2612.16281)|null|
+|**2026-12-10**|**Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures**|Zhenghao Hua et.al.|[2612.16224](http://arxiv.org/abs/2612.16224)|null|
+|**2026-12-10**|**Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding**|Jingfeng Gou et.al.|[2612.16148](http://arxiv.org/abs/2612.16148)|**[link](https://github.com/18180000/AMaSa2VA)**|
+|**2026-12-10**|**Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach**|Yuan Zhao et.al.|[2612.16128](http://arxiv.org/abs/2612.16128)|null|
+|**2026-12-10**|**CMRC: Consistent Multi-level Representation Calibration for Cross-Domain Zero-Shot Anomaly Detection**|Hangxu Fang et.al.|[2612.16016](http://arxiv.org/abs/2612.16016)|null|
+|**2026-12-10**|**When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking**|Yuxiang Li et.al.|[2612.16012](http://arxiv.org/abs/2612.16012)|null|
+|**2026-12-09**|**HELIOS: An HBM-Based Architecture for End-to-End Hyperdimensional Computing**|Ahmed Mamdouh et.al.|[2612.15743](http://arxiv.org/abs/2612.15743)|null|
+|**2026-12-09**|**Detection of the aromatic molecule benzonitrile towards an accreting prestellar core**|Samantha Scibelli et.al.|[2612.15667](http://arxiv.org/abs/2612.15667)|null|
 |**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|**[link](https://github.com/Zeyu-Xiao/contextdepth)**|
 |**2026-12-09**|**Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs**|Matthew Sharp et.al.|[2612.15240](http://arxiv.org/abs/2612.15240)|null|
 |**2026-12-09**|**KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs**|Zhuoran Li et.al.|[2612.15049](http://arxiv.org/abs/2612.15049)|null|
@@ -76,7 +88,7 @@
 |**2026-12-09**|**A modal model of the 1547 Alessandro Trasuntino harpsichord: measurement, numerical design and validation**|Michele Ducceschi et.al.|[2612.14918](http://arxiv.org/abs/2612.14918)|null|
 |**2026-12-09**|**AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages**|Thanni Adewuyi et.al.|[2612.14539](http://arxiv.org/abs/2612.14539)|null|
 |**2026-12-09**|**PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation**|Mingjie Han et.al.|[2612.14496](http://arxiv.org/abs/2612.14496)|null|
-|**2026-12-09**|**Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries**|Tharindu Fernando et.al.|[2612.14314](http://arxiv.org/abs/2612.14314)|null|
+|**2026-12-10**|**Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries**|Tharindu Fernando et.al.|[2612.14314](http://arxiv.org/abs/2612.14314)|null|
 |**2026-12-09**|**Understanding Stablecoin Depegging through Role-Aware Fund Flow Analysis**|Yuexin Xiang et.al.|[2612.14298](http://arxiv.org/abs/2612.14298)|null|
 |**2026-12-09**|**Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks**|Khalid Shaikh et.al.|[2612.14239](http://arxiv.org/abs/2612.14239)|null|
 |**2026-12-09**|**EvoMAN: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion**|Enlong Wang et.al.|[2612.14183](http://arxiv.org/abs/2612.14183)|null|
@@ -257,27 +269,17 @@
 |**2026-11-20**|**Refrain: Learning Multi-Shot Consistency from Inconsistent References for A $^2$ O Video Generation**|Hongru Yan et.al.|[2611.27806](http://arxiv.org/abs/2611.27806)|null|
 |**2026-11-20**|**PGS-PCQA: Perceptually Gated Synthetic Supervision for No-Reference Point Cloud Quality Assessment**|Qinyuan Fan et.al.|[2611.27512](http://arxiv.org/abs/2611.27512)|**[link](https://github.com/Fan-QY/PGS-PCQA)**|
 |**2026-11-20**|**Accountable AI Delegation in Banking: Identity, Commitment Controls, Decision Evidence and Recovery**|Walter Kurz et.al.|[2611.27505](http://arxiv.org/abs/2611.27505)|null|
-|**2026-11-20**|**Neurodegenerative Differential Diagnosis with Knowledge-enhanced Structural Reasoning**|Mingxuan Wang et.al.|[2611.27427](http://arxiv.org/abs/2611.27427)|null|
-|**2026-11-20**|**AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control**|Qianxing Li et.al.|[2611.27397](http://arxiv.org/abs/2611.27397)|null|
-|**2026-11-20**|**WePM: Hierarchical Conflict Reconciliation for Unified MLLMs**|Zhiqiang Yuan et.al.|[2611.27365](http://arxiv.org/abs/2611.27365)|**[link](https://github.com/Tencent/WePocketModel)**|
-|**2026-11-20**|**Crafting the Difference, Grounding the Evidence: Discriminative Concept Learning for Zero-Shot Skeleton Action Recognition**|Siyu Zhu et.al.|[2611.27135](http://arxiv.org/abs/2611.27135)|null|
-|**2026-11-20**|**Separating Automation Gains from Agent Contributions in AI-Assisted Model Validation**|M. Ahmadi Achachlouei et.al.|[2611.27094](http://arxiv.org/abs/2611.27094)|null|
-|**2026-11-20**|**Auditing and Adapting kNNGuard for Long-Context Prompts**|Niccolò Ronchetti et.al.|[2611.27084](http://arxiv.org/abs/2611.27084)|null|
-|**2026-11-20**|**Early Assessment Submission and Subsequent Course Outcome: A Day-30 Landmark Observational Analysis of OULAD with Explicit Weighting Diagnostics**|Devis Wawan Saputra et.al.|[2611.27005](http://arxiv.org/abs/2611.27005)|null|
-|**2026-11-20**|**JevRisk: Zero-Shot Financial Risk Assessment with a Language Decision Model**|Yaodong Yang et.al.|[2611.26999](http://arxiv.org/abs/2611.26999)|null|
-|**2026-11-19**|**Know Your Context Bank: Repairing Inconsistency and Measuring Generalization in Context-Aware Text-to-SQL**|Hailong Li et.al.|[2611.26775](http://arxiv.org/abs/2611.26775)|null|
-|**2026-11-19**|**Held-to-Maturity Accounting: Hidden Losses and Systemic Fragility**|Dongxu Li et.al.|[2611.26700](http://arxiv.org/abs/2611.26700)|null|
-|**2026-11-19**|**The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models**|Md. Abdullah Al Zami et.al.|[2611.26545](http://arxiv.org/abs/2611.26545)|null|
-|**2026-11-19**|**A Three-Factor Hull-White Scenario Generator for Macro-Financial Stress Forecasting**|Ahmad Qadi et.al.|[2611.26200](http://arxiv.org/abs/2611.26200)|null|
 
-> Showing the latest 200 of 253 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 265 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## AI与经济学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Benchmarking Causal Machine Learning for Heterogeneous Dose-Response in African Smallholder Agriculture**|Diego Quintero et.al.|[2612.16834](http://arxiv.org/abs/2612.16834)|null|
+|**2026-12-10**|**Strategic Games and Algorithmic Secrecy**|Ignacio Cofone et.al.|[2612.16831](http://arxiv.org/abs/2612.16831)|null|
 |**2026-12-04**|**Assessing conditional average treatment effect estimates via matching**|Feipeng Liu et.al.|[2612.07036](http://arxiv.org/abs/2612.07036)|null|
 |**2026-11-30**|**Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms**|Aleena Sultan et.al.|[2612.00094](http://arxiv.org/abs/2612.00094)|null|
 |**2026-11-25**|**Predicting acute food crises and discovering actionable drivers with causal machine learning**|Mélissande Machefer et.al.|[2611.34629](http://arxiv.org/abs/2611.34629)|null|
@@ -314,12 +316,13 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## 企业创新
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost**|Chijung Park et.al.|[2612.15802](http://arxiv.org/abs/2612.15802)|null|
 |**2026-12-09**|**Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice**|Inhyuk Cho et.al.|[2612.15137](http://arxiv.org/abs/2612.15137)|null|
 |**2026-12-09**|**Learning-Free Attribute Hypergraphs for Relational Retrieval**|Tsuyoshi Yamashita et.al.|[2612.15128](http://arxiv.org/abs/2612.15128)|null|
 |**2026-12-08**|**Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale**|Nicola Cogotti et.al.|[2612.13449](http://arxiv.org/abs/2612.13449)|null|
@@ -370,7 +373,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors

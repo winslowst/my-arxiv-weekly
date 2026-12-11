@@ -1,8 +1,10 @@
 ## AI与经济学 (2026)
-> 35 papers, [archive 2026](./README.md)
+> 37 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Benchmarking Causal Machine Learning for Heterogeneous Dose-Response in African Smallholder Agriculture**|Diego Quintero et.al.|[2612.16834](http://arxiv.org/abs/2612.16834)|<span class="null">—</span>|
+|**2026-12-10**|**Strategic Games and Algorithmic Secrecy**|Ignacio Cofone et.al.|[2612.16831](http://arxiv.org/abs/2612.16831)|<span class="null">—</span>|
 |**2026-12-04**|**Assessing conditional average treatment effect estimates via matching**|Feipeng Liu et.al.|[2612.07036](http://arxiv.org/abs/2612.07036)|<span class="null">—</span>|
 |**2026-11-30**|**Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms**|Aleena Sultan et.al.|[2612.00094](http://arxiv.org/abs/2612.00094)|<span class="null">—</span>|
 |**2026-11-25**|**Predicting acute food crises and discovering actionable drivers with causal machine learning**|Mélissande Machefer et.al.|[2611.34629](http://arxiv.org/abs/2611.34629)|<span class="null">—</span>|
