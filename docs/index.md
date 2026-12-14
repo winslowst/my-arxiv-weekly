@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.12</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.14</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[34](./archive/2026/城市经济.md)|[265](./archive/2026/金融学.md)|[37](./archive/2026/AI与经济学.md)|[50](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[34](./archive/2026/城市经济.md)|[265](./archive/2026/金融学.md)|[37](./archive/2026/AI与经济学.md)|[51](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -312,6 +312,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Design Patent Prior-Art Retrieval Grounded in Examiner Citations**|Youjin Jung et.al.|[2612.18571](http://arxiv.org/abs/2612.18571)|<span class="null">—</span>|
 |**2026-12-09**|**ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost**|Chijung Park et.al.|[2612.15802](http://arxiv.org/abs/2612.15802)|<span class="null">—</span>|
 |**2026-12-09**|**Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice**|Inhyuk Cho et.al.|[2612.15137](http://arxiv.org/abs/2612.15137)|<span class="null">—</span>|
 |**2026-12-09**|**Learning-Free Attribute Hypergraphs for Relational Retrieval**|Tsuyoshi Yamashita et.al.|[2612.15128](http://arxiv.org/abs/2612.15128)|<span class="null">—</span>|
