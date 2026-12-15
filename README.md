@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -63,7 +63,7 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## 金融学
 
@@ -71,7 +71,7 @@
 |---|---|---|---|---|
 |**2026-12-10**|**Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection**|Zicong Chen et.al.|[2612.16943](http://arxiv.org/abs/2612.16943)|**[link](https://github.com/snowgoose1975/Few-Shot-Industrial-Visual-Anomaly-Detection)**|
 |**2026-12-10**|**PhAIL: Real-Robot Policy Benchmarking from First Principles**|Sergey Arkhangelskiy et.al.|[2612.16633](http://arxiv.org/abs/2612.16633)|null|
-|**2026-12-10**|**Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models**|Tao Han et.al.|[2612.16507](http://arxiv.org/abs/2612.16507)|null|
+|**2026-12-10**|**Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models**|Tao Han et.al.|[2612.16507](http://arxiv.org/abs/2612.16507)|**[link](https://github.com/Tauhmax/Sibling-Attack)**|
 |**2026-12-10**|**HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates**|Qifei Wu et.al.|[2612.16354](http://arxiv.org/abs/2612.16354)|null|
 |**2026-12-10**|**Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation**|Kuo Lin et.al.|[2612.16281](http://arxiv.org/abs/2612.16281)|null|
 |**2026-12-10**|**Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures**|Zhenghao Hua et.al.|[2612.16224](http://arxiv.org/abs/2612.16224)|null|
@@ -272,7 +272,7 @@
 
 > Showing the latest 200 of 265 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -316,7 +316,7 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## 企业创新
 
@@ -324,7 +324,7 @@
 |---|---|---|---|---|
 |**2026-12-11**|**Design Patent Prior-Art Retrieval Grounded in Examiner Citations**|Youjin Jung et.al.|[2612.18571](http://arxiv.org/abs/2612.18571)|null|
 |**2026-12-09**|**ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost**|Chijung Park et.al.|[2612.15802](http://arxiv.org/abs/2612.15802)|null|
-|**2026-12-09**|**Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice**|Inhyuk Cho et.al.|[2612.15137](http://arxiv.org/abs/2612.15137)|null|
+|**2026-12-09**|**Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice**|Inhyuk Cho et.al.|[2612.15137](http://arxiv.org/abs/2612.15137)|**[link](https://github.com/Jeryi-Sun/LLM-and-Law)**|
 |**2026-12-09**|**Learning-Free Attribute Hypergraphs for Relational Retrieval**|Tsuyoshi Yamashita et.al.|[2612.15128](http://arxiv.org/abs/2612.15128)|null|
 |**2026-12-08**|**Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale**|Nicola Cogotti et.al.|[2612.13449](http://arxiv.org/abs/2612.13449)|null|
 |**2026-12-08**|**Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities**|Théo A. Neukomm et.al.|[2612.12524](http://arxiv.org/abs/2612.12524)|null|
@@ -374,7 +374,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.14</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.15</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -65,7 +65,7 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-10**|**Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection**|Zicong Chen et.al.|[2612.16943](http://arxiv.org/abs/2612.16943)|**[link](https://github.com/snowgoose1975/Few-Shot-Industrial-Visual-Anomaly-Detection)**|
 |**2026-12-10**|**PhAIL: Real-Robot Policy Benchmarking from First Principles**|Sergey Arkhangelskiy et.al.|[2612.16633](http://arxiv.org/abs/2612.16633)|<span class="null">—</span>|
-|**2026-12-10**|**Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models**|Tao Han et.al.|[2612.16507](http://arxiv.org/abs/2612.16507)|<span class="null">—</span>|
+|**2026-12-10**|**Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models**|Tao Han et.al.|[2612.16507](http://arxiv.org/abs/2612.16507)|**[link](https://github.com/Tauhmax/Sibling-Attack)**|
 |**2026-12-10**|**HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates**|Qifei Wu et.al.|[2612.16354](http://arxiv.org/abs/2612.16354)|<span class="null">—</span>|
 |**2026-12-10**|**Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation**|Kuo Lin et.al.|[2612.16281](http://arxiv.org/abs/2612.16281)|<span class="null">—</span>|
 |**2026-12-10**|**Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures**|Zhenghao Hua et.al.|[2612.16224](http://arxiv.org/abs/2612.16224)|<span class="null">—</span>|
@@ -314,7 +314,7 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-11**|**Design Patent Prior-Art Retrieval Grounded in Examiner Citations**|Youjin Jung et.al.|[2612.18571](http://arxiv.org/abs/2612.18571)|<span class="null">—</span>|
 |**2026-12-09**|**ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost**|Chijung Park et.al.|[2612.15802](http://arxiv.org/abs/2612.15802)|<span class="null">—</span>|
-|**2026-12-09**|**Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice**|Inhyuk Cho et.al.|[2612.15137](http://arxiv.org/abs/2612.15137)|<span class="null">—</span>|
+|**2026-12-09**|**Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice**|Inhyuk Cho et.al.|[2612.15137](http://arxiv.org/abs/2612.15137)|**[link](https://github.com/Jeryi-Sun/LLM-and-Law)**|
 |**2026-12-09**|**Learning-Free Attribute Hypergraphs for Relational Retrieval**|Tsuyoshi Yamashita et.al.|[2612.15128](http://arxiv.org/abs/2612.15128)|<span class="null">—</span>|
 |**2026-12-08**|**Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale**|Nicola Cogotti et.al.|[2612.13449](http://arxiv.org/abs/2612.13449)|<span class="null">—</span>|
 |**2026-12-08**|**Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities**|Théo A. Neukomm et.al.|[2612.12524](http://arxiv.org/abs/2612.12524)|<span class="null">—</span>|
