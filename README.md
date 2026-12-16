@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,12 +22,13 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[34](./docs/archive/2026/城市经济.md)|[295](./docs/archive/2026/金融学.md)|[37](./docs/archive/2026/AI与经济学.md)|[54](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[35](./docs/archive/2026/城市经济.md)|[309](./docs/archive/2026/金融学.md)|[37](./docs/archive/2026/AI与经济学.md)|[55](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**On a Semi-homogeneous Panel Vector Autoregressive Model**|Zihao Pu et.al.|[2612.23754](http://arxiv.org/abs/2612.23754)|null|
 |**2026-12-02**|**Nighttime light coactivation networks map coordinated urban growth worldwide**|Baiyue He et.al.|[2612.03318](http://arxiv.org/abs/2612.03318)|null|
 |**2026-11-26**|**Universal power law and condensation of wealth or population in nonequilibrium exchange games**|Oleg A. Igoshin et.al.|[2611.36578](http://arxiv.org/abs/2611.36578)|null|
 |**2026-11-25**|**Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces**|Alexis Comber et.al.|[2611.34214](http://arxiv.org/abs/2611.34214)|null|
@@ -63,17 +64,31 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design**|Yuxuan Bao et.al.|[2612.25079](http://arxiv.org/abs/2612.25079)|null|
+|**2026-12-15**|**Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation**|Guangran Cheng et.al.|[2612.24800](http://arxiv.org/abs/2612.24800)|**[link](https://github.com/InternLM/Sage-Evolve)**|
+|**2026-12-15**|**T $^2$ -Cache: Selective Procedural Memory Intervention for Search Agents**|Yuming Zhuang et.al.|[2612.24730](http://arxiv.org/abs/2612.24730)|null|
+|**2026-12-15**|**CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems**|Clément Fournier et.al.|[2612.24197](http://arxiv.org/abs/2612.24197)|null|
+|**2026-12-15**|**Koopman Estimation of Liang-Kleeman Information Flow for Nonlinear Stochastic Systems**|Kewei Huang et.al.|[2612.24083](http://arxiv.org/abs/2612.24083)|null|
+|**2026-12-15**|**PanoTVP: Panorama-Aware Text-Visual Prompt Collaboration for Open Panoramic Segmentation**|Yitao Zhu et.al.|[2612.24028](http://arxiv.org/abs/2612.24028)|null|
+|**2026-12-15**|**Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification**|Gopinath Behera et.al.|[2612.23970](http://arxiv.org/abs/2612.23970)|null|
+|**2026-12-15**|**Factorized Fast Memories for Linearizing Vision Transformers**|Yuxin Mao et.al.|[2612.23861](http://arxiv.org/abs/2612.23861)|null|
+|**2026-12-15**|**Recalibrating the Reserve Bank of New Zealand's Medium-Term Official Cash Rate Projections**|Teo Susnjak et.al.|[2612.23501](http://arxiv.org/abs/2612.23501)|null|
+|**2026-12-14**|**Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework for Interpreting Central Bank Communications in the United States**|Foster B. Dompreh et.al.|[2612.23469](http://arxiv.org/abs/2612.23469)|**[link](https://github.com/kw3ku/MPSI)**|
+|**2026-12-14**|**AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains**|Oph{é}lia Miralles et.al.|[2612.23252](http://arxiv.org/abs/2612.23252)|null|
+|**2026-12-14**|**Ability Posteriors as Priors: An Exact Factorization for Item-Subset Inference in Adaptive Tests**|Paul A. Jewsbury et.al.|[2612.23237](http://arxiv.org/abs/2612.23237)|null|
+|**2026-12-14**|**CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining**|Gaochen Wu et.al.|[2612.23219](http://arxiv.org/abs/2612.23219)|null|
+|**2026-12-13**|**Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin**|Keqin Xie et.al.|[2612.23081](http://arxiv.org/abs/2612.23081)|null|
 |**2026-12-14**|**Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France**|Alejandro M. F. Rivas et.al.|[2612.22804](http://arxiv.org/abs/2612.22804)|null|
 |**2026-12-14**|**Multi-Agent Differentiable Simulators**|Matias Urzua et.al.|[2612.22657](http://arxiv.org/abs/2612.22657)|**[link](https://github.com/murzua7/mads-jax)**|
 |**2026-12-14**|**Benchmarking hosted and local System One models on regulated and sensitive text**|Shaman Narayanasamy et.al.|[2612.22646](http://arxiv.org/abs/2612.22646)|**[link](https://github.com/shaman-narayanasamy/system-one-eval)**|
 |**2026-12-14**|**PMD: Plan Memory Diffuser for Preference Offline Planning**|Yao Zhang et.al.|[2612.22278](http://arxiv.org/abs/2612.22278)|null|
-|**2026-12-14**|**Auditing Rank-Based Evaluation with Finite Reference Banks**|Xiaofeng Shi et.al.|[2612.21959](http://arxiv.org/abs/2612.21959)|**[link](https://github.com/xiaofengShi/finiterank)**|
+|**2026-12-15**|**Auditing Rank-Based Evaluation with Finite Reference Banks**|Xiaofeng Shi et.al.|[2612.21959](http://arxiv.org/abs/2612.21959)|**[link](https://github.com/xiaofengShi/finiterank)**|
 |**2026-12-14**|**Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation**|Yuhao Ke et.al.|[2612.21865](http://arxiv.org/abs/2612.21865)|null|
 |**2026-12-14**|**Diagonal State Space Models Are Rational Dictionaries: Closed-Form Orthogonalization Removes Kernel-Bank Collapse**|Xiao Liu et.al.|[2612.21828](http://arxiv.org/abs/2612.21828)|null|
 |**2026-12-14**|**Semantic Representations Across Imagery Conditions in EEG Decoding**|Eunyeong Ko et.al.|[2612.21583](http://arxiv.org/abs/2612.21583)|null|
@@ -255,24 +270,10 @@
 |**2026-11-26**|**TIMA: Test-Time Internalization for Agentic Memory**|Xiaohang Sui et.al.|[2611.35707](http://arxiv.org/abs/2611.35707)|null|
 |**2026-11-26**|**Failed Rollouts Still Teach: Teacher-Free Supervision for Code Repair**|Chenyu Zhou et.al.|[2611.35651](http://arxiv.org/abs/2611.35651)|null|
 |**2026-11-26**|**TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models**|Soomin Lee et.al.|[2611.35568](http://arxiv.org/abs/2611.35568)|null|
-|**2026-11-26**|**Limits of Per-Group Privacy Gates for Synthetic Tables: Sample-Size Floors, Pooled Masking, and Three Failed Specifications**|Aniket Tapre et.al.|[2611.35410](http://arxiv.org/abs/2611.35410)|null|
-|**2026-11-25**|**Post-Hoc Critic Comparison and Adaptive Routing via Split-Point Analysis for Offline Reinforcement Learning**|Zhizhong Zhao et.al.|[2611.35248](http://arxiv.org/abs/2611.35248)|null|
-|**2026-11-25**|**Tracking the multiscale celerity of turbulent wall footprints**|Massimo Miozzi et.al.|[2611.35204](http://arxiv.org/abs/2611.35204)|null|
-|**2026-11-25**|**Contrasting anisotropic lattice responses of the $5d^1$ wolframites MgReO$_4$ and ZnReO$_4$**|Ugne Miniotaite et.al.|[2611.35074](http://arxiv.org/abs/2611.35074)|null|
-|**2026-11-25**|**PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank**|Bich Ngoc Doan et.al.|[2611.34785](http://arxiv.org/abs/2611.34785)|**[link](https://github.com/swiss-ai/personafactory)**|
-|**2026-11-25**|**Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models**|Zikai Zhang et.al.|[2611.34614](http://arxiv.org/abs/2611.34614)|null|
-|**2026-11-25**|**M $^{2}$ AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation**|Liufan Tan et.al.|[2611.34560](http://arxiv.org/abs/2611.34560)|null|
-|**2026-11-25**|**A Calibration-Referenced Protocol for Measuring Decision Stability under Reference Bank Compression**|Yiwen Chen et.al.|[2611.34134](http://arxiv.org/abs/2611.34134)|null|
-|**2026-11-25**|**Empirical De-Quantization and Norm-Controlled Spectral Audit of Quantum Cognition Machine Learning in an Emerging Equity Market**|Pavel Chuklanov et.al.|[2611.33942](http://arxiv.org/abs/2611.33942)|**[link](https://github.com/alpha7en/QCML_Emerging_Market)**|
-|**2026-11-25**|**SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation**|Zeyang Guan et.al.|[2611.33915](http://arxiv.org/abs/2611.33915)|**[link](https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation)**|
-|**2026-11-25**|**Self-supervised Clipped-objective Reinforcement Leaning Framework for Risk-aware Portfolio Management**|Zongshen Mu et.al.|[2611.33652](http://arxiv.org/abs/2611.33652)|null|
-|**2026-11-24**|**ArtLang-4D: Articulation-Aware Dynamic Language Fields from Monocular Videos**|Sylvia Yuan et.al.|[2611.33511](http://arxiv.org/abs/2611.33511)|null|
-|**2026-11-24**|**ProX-MAD: Aggregating Spatial Context into Representative Proxies for Few-shot Medical Anomaly Detection**|Seunghyun Oh et.al.|[2611.32941](http://arxiv.org/abs/2611.32941)|null|
-|**2026-11-24**|**One Subspace Is Not Enough: LocalSubspaceAD for Training-Free Few-Shot Anomaly Detection**|Daniel Pröll et.al.|[2611.32424](http://arxiv.org/abs/2611.32424)|null|
 
-> Showing the latest 200 of 295 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 309 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -316,12 +317,13 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## 企业创新
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**SPECTER3: Embeddings for Scientific Search and Patent Retrieval**|Shriya Atmakuri et.al.|[2612.23488](http://arxiv.org/abs/2612.23488)|null|
 |**2026-12-14**|**Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy**|Karolina Łempicka-Mirek et.al.|[2612.22808](http://arxiv.org/abs/2612.22808)|null|
 |**2026-12-14**|**Benchmarking large language models for antibody binding prediction with BaGround**|Yang Tan et.al.|[2612.21346](http://arxiv.org/abs/2612.21346)|null|
 |**2026-12-13**|**On Physics, Technologies, and Experimental Facilities: A Personal Account of Global High-Energy Physics**|J. Gao et.al.|[2612.20454](http://arxiv.org/abs/2612.20454)|null|
@@ -377,7 +379,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
