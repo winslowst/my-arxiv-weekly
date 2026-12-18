@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.17</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.18</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[35](./archive/2026/城市经济.md)|[309](./archive/2026/金融学.md)|[37](./archive/2026/AI与经济学.md)|[55](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[35](./archive/2026/城市经济.md)|[325](./archive/2026/金融学.md)|[37](./archive/2026/AI与经济学.md)|[56](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -64,6 +64,22 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses**|Jonathan Brokman et.al.|[2612.28459](http://arxiv.org/abs/2612.28459)|<span class="null">—</span>|
+|**2026-12-17**|**A joint bidirectional stochastic order with an application to index funds**|María Concepción López-Díaz et.al.|[2612.28396](http://arxiv.org/abs/2612.28396)|<span class="null">—</span>|
+|**2026-12-17**|**The Gap Between Link Prediction and Network Reconstruction in Financial Market**|Fail Gafarov et.al.|[2612.28327](http://arxiv.org/abs/2612.28327)|<span class="null">—</span>|
+|**2026-12-17**|**DECIDE Benchmark: Decision Evaluation in Calls**|Harsh Pare et.al.|[2612.28106](http://arxiv.org/abs/2612.28106)|<span class="null">—</span>|
+|**2026-12-17**|**TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition**|Shanmukha Vellamcheti et.al.|[2612.27717](http://arxiv.org/abs/2612.27717)|<span class="null">—</span>|
+|**2026-12-16**|**Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents**|Zijian Xu et.al.|[2612.27408](http://arxiv.org/abs/2612.27408)|<span class="null">—</span>|
+|**2026-12-16**|**Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization**|Ghazaleh Khodabandelou et.al.|[2612.27307](http://arxiv.org/abs/2612.27307)|<span class="null">—</span>|
+|**2026-12-16**|**Optimal complex eigenvalue shrinkage for cleaning asymmetric covariance matrices and time-series data**|Joseph W. Baron et.al.|[2612.27209](http://arxiv.org/abs/2612.27209)|<span class="null">—</span>|
+|**2026-12-16**|**Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries**|Guan-Ju Peng et.al.|[2612.26997](http://arxiv.org/abs/2612.26997)|<span class="null">—</span>|
+|**2026-12-16**|**Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images**|Kaiwen Sun et.al.|[2612.26724](http://arxiv.org/abs/2612.26724)|<span class="null">—</span>|
+|**2026-12-16**|**Detonation cell size is a distribution, not a number: an open and reproducible measurement from soot-foil records**|Karthik Thyagarajan et.al.|[2612.26492](http://arxiv.org/abs/2612.26492)|**[link](https://github.com/fedres/sootviz)**|
+|**2026-12-16**|**Some Aspects of Matrix Theory via Positivity Bootstrap**|Shu Luo et.al.|[2612.26176](http://arxiv.org/abs/2612.26176)|<span class="null">—</span>|
+|**2026-12-16**|**Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach**|Carlos García-Azpeitia et.al.|[2612.26053](http://arxiv.org/abs/2612.26053)|<span class="null">—</span>|
+|**2026-12-16**|**Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues**|Prajwal Vijay Kajare et.al.|[2612.25920](http://arxiv.org/abs/2612.25920)|<span class="null">—</span>|
+|**2026-12-16**|**C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing**|Chunzheng Zhu et.al.|[2612.25888](http://arxiv.org/abs/2612.25888)|**[link](https://github.com/zhcz328/C-Bench)**|
+|**2026-12-15**|**Constraint preserving quantum circuits for credit line optimization**|Andras Ferenczi et.al.|[2612.25371](http://arxiv.org/abs/2612.25371)|<span class="null">—</span>|
 |**2026-12-15**|**Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design**|Yuxuan Bao et.al.|[2612.25079](http://arxiv.org/abs/2612.25079)|<span class="null">—</span>|
 |**2026-12-15**|**Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation**|Guangran Cheng et.al.|[2612.24800](http://arxiv.org/abs/2612.24800)|**[link](https://github.com/InternLM/Sage-Evolve)**|
 |**2026-12-15**|**T $^2$ -Cache: Selective Procedural Memory Intervention for Search Agents**|Yuming Zhuang et.al.|[2612.24730](http://arxiv.org/abs/2612.24730)|<span class="null">—</span>|
@@ -74,7 +90,7 @@ layout: default
 |**2026-12-15**|**Factorized Fast Memories for Linearizing Vision Transformers**|Yuxin Mao et.al.|[2612.23861](http://arxiv.org/abs/2612.23861)|<span class="null">—</span>|
 |**2026-12-15**|**Recalibrating the Reserve Bank of New Zealand's Medium-Term Official Cash Rate Projections**|Teo Susnjak et.al.|[2612.23501](http://arxiv.org/abs/2612.23501)|<span class="null">—</span>|
 |**2026-12-14**|**Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework for Interpreting Central Bank Communications in the United States**|Foster B. Dompreh et.al.|[2612.23469](http://arxiv.org/abs/2612.23469)|**[link](https://github.com/kw3ku/MPSI)**|
-|**2026-12-14**|**AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains**|Oph{é}lia Miralles et.al.|[2612.23252](http://arxiv.org/abs/2612.23252)|<span class="null">—</span>|
+|**2026-12-14**|**AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains**|Ophélia Miralles et.al.|[2612.23252](http://arxiv.org/abs/2612.23252)|<span class="null">—</span>|
 |**2026-12-14**|**Ability Posteriors as Priors: An Exact Factorization for Item-Subset Inference in Adaptive Tests**|Paul A. Jewsbury et.al.|[2612.23237](http://arxiv.org/abs/2612.23237)|<span class="null">—</span>|
 |**2026-12-14**|**CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining**|Gaochen Wu et.al.|[2612.23219](http://arxiv.org/abs/2612.23219)|<span class="null">—</span>|
 |**2026-12-13**|**Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin**|Keqin Xie et.al.|[2612.23081](http://arxiv.org/abs/2612.23081)|<span class="null">—</span>|
@@ -248,24 +264,8 @@ layout: default
 |**2026-11-27**|**Collective Criticality through Adaptive Investor-Market Feedback**|Jiazhen Liu et.al.|[2611.37279](http://arxiv.org/abs/2611.37279)|<span class="null">—</span>|
 |**2026-11-27**|**Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception**|Bing Li et.al.|[2611.37251](http://arxiv.org/abs/2611.37251)|<span class="null">—</span>|
 |**2026-11-27**|**LLM Agent Performance on Obfuscated Financial Data**|David Bencsik et.al.|[2611.37177](http://arxiv.org/abs/2611.37177)|<span class="null">—</span>|
-|**2026-11-27**|**UniMap-Verify: One-Class Map-Image Consistency Verification with MLLM-Guided Semantic Hard Negatives**|Bokang Yang et.al.|[2611.37133](http://arxiv.org/abs/2611.37133)|**[link](https://github.com/yangbokang/UniMap-Verify)**|
-|**2026-11-27**|**FedRCA: Rank-Conjugate Adaptation for Heterogeneous-Rank Federated LoRA**|Yiming Chen et.al.|[2611.37101](http://arxiv.org/abs/2611.37101)|<span class="null">—</span>|
-|**2026-11-27**|**Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning**|Zinuo Li et.al.|[2611.36990](http://arxiv.org/abs/2611.36990)|<span class="null">—</span>|
-|**2026-11-27**|**Lightweight Tool Probing: Showing LLM Agents What Their Tools Return**|Yuchen Mao et.al.|[2611.36974](http://arxiv.org/abs/2611.36974)|<span class="null">—</span>|
-|**2026-11-27**|**G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning**|Jue Hou et.al.|[2611.36935](http://arxiv.org/abs/2611.36935)|**[link](https://github.com/XMUDeepLIT/G-Skill)**|
-|**2026-11-27**|**Links Are Not Enough: Higher-Order Structure and Bargaining over Coherent Agreements**|Tomohiro Uchiyama et.al.|[2611.36900](http://arxiv.org/abs/2611.36900)|<span class="null">—</span>|
-|**2026-11-26**|**MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution**|Litong Liu et.al.|[2611.36706](http://arxiv.org/abs/2611.36706)|**[link](https://github.com/Litong-Liu/MemRSI)**|
-|**2026-11-26**|**A Bayesian scale-mixture power-asymmetric model for quantile regression with an application to tail-risk forecasting**|Nikita Rawat et.al.|[2611.36600](http://arxiv.org/abs/2611.36600)|<span class="null">—</span>|
-|**2026-11-26**|**From a Billion Poses to One: Global Registration of 2D Histology to MRI Volumes**|Stefan Brandstätter et.al.|[2611.36553](http://arxiv.org/abs/2611.36553)|<span class="null">—</span>|
-|**2026-11-26**|**Innovation, Liquidity and Banks**|Gerasimos Lianos et.al.|[2611.36268](http://arxiv.org/abs/2611.36268)|<span class="null">—</span>|
-|**2026-11-26**|**Product Cycle and the Industry Cycle**|Gerasimos Lianos et.al.|[2611.35963](http://arxiv.org/abs/2611.35963)|<span class="null">—</span>|
-|**2026-11-26**|**Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training**|Mingzhe Ye et.al.|[2611.35793](http://arxiv.org/abs/2611.35793)|<span class="null">—</span>|
-|**2026-11-26**|**CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis**|Huayi Wang et.al.|[2611.35717](http://arxiv.org/abs/2611.35717)|<span class="null">—</span>|
-|**2026-11-26**|**TIMA: Test-Time Internalization for Agentic Memory**|Xiaohang Sui et.al.|[2611.35707](http://arxiv.org/abs/2611.35707)|<span class="null">—</span>|
-|**2026-11-26**|**Failed Rollouts Still Teach: Teacher-Free Supervision for Code Repair**|Chenyu Zhou et.al.|[2611.35651](http://arxiv.org/abs/2611.35651)|<span class="null">—</span>|
-|**2026-11-26**|**TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models**|Soomin Lee et.al.|[2611.35568](http://arxiv.org/abs/2611.35568)|<span class="null">—</span>|
 
-> Showing the latest 200 of 309 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 325 papers, see the [archive](#archive) for all.
 
 <h2 id="ai与经济学">AI与经济学</h2>
 
@@ -313,6 +313,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Provenance Verification for Vision-Language Models Robust to Downstream Adaptation**|Hongyi Miao et.al.|[2612.28008](http://arxiv.org/abs/2612.28008)|<span class="null">—</span>|
 |**2026-12-15**|**SPECTER3: Embeddings for Scientific Search and Patent Retrieval**|Shriya Atmakuri et.al.|[2612.23488](http://arxiv.org/abs/2612.23488)|<span class="null">—</span>|
 |**2026-12-14**|**Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy**|Karolina Łempicka-Mirek et.al.|[2612.22808](http://arxiv.org/abs/2612.22808)|<span class="null">—</span>|
 |**2026-12-14**|**Benchmarking large language models for antibody binding prediction with BaGround**|Yang Tan et.al.|[2612.21346](http://arxiv.org/abs/2612.21346)|<span class="null">—</span>|
