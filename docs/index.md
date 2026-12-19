@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.18</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.19</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[35](./archive/2026/城市经济.md)|[325](./archive/2026/金融学.md)|[37](./archive/2026/AI与经济学.md)|[56](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[35](./archive/2026/城市经济.md)|[332](./archive/2026/金融学.md)|[37](./archive/2026/AI与经济学.md)|[57](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -64,10 +64,17 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation**|Hao Shi et.al.|[2612.29305](http://arxiv.org/abs/2612.29305)|<span class="null">—</span>|
+|**2026-12-17**|**Distribution-Based Synthetic Responses Support Psychometric Item Pretesting**|Joe Watson et.al.|[2612.29211](http://arxiv.org/abs/2612.29211)|<span class="null">—</span>|
+|**2026-12-17**|**More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies**|Bernardo Alves Furtado et.al.|[2612.29189](http://arxiv.org/abs/2612.29189)|**[link](https://github.com/bafurtado/ps3)**|
+|**2026-12-17**|**Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion**|Nazanin Ahmadi Daryakenari et.al.|[2612.29153](http://arxiv.org/abs/2612.29153)|<span class="null">—</span>|
+|**2026-12-17**|**Towards a Universal Optical Foundation Model for Earth Observation**|Xuyang Li et.al.|[2612.28858](http://arxiv.org/abs/2612.28858)|<span class="null">—</span>|
+|**2026-12-17**|**Brain-Guided Personalized Calibration for EEG-to-Image Retrieval Beyond Encoder Adaptation**|Kilichbek Haydarov et.al.|[2612.28754](http://arxiv.org/abs/2612.28754)|<span class="null">—</span>|
+|**2026-12-17**|**The Non-Player Character Bank**|Xiao Zhang et.al.|[2612.28679](http://arxiv.org/abs/2612.28679)|<span class="null">—</span>|
 |**2026-12-17**|**One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses**|Jonathan Brokman et.al.|[2612.28459](http://arxiv.org/abs/2612.28459)|<span class="null">—</span>|
 |**2026-12-17**|**A joint bidirectional stochastic order with an application to index funds**|María Concepción López-Díaz et.al.|[2612.28396](http://arxiv.org/abs/2612.28396)|<span class="null">—</span>|
 |**2026-12-17**|**The Gap Between Link Prediction and Network Reconstruction in Financial Market**|Fail Gafarov et.al.|[2612.28327](http://arxiv.org/abs/2612.28327)|<span class="null">—</span>|
-|**2026-12-17**|**DECIDE Benchmark: Decision Evaluation in Calls**|Harsh Pare et.al.|[2612.28106](http://arxiv.org/abs/2612.28106)|<span class="null">—</span>|
+|**2026-12-17**|**DECIDE Benchmark: Decision Evaluation in Calls**|Harsh Pare et.al.|[2612.28106](http://arxiv.org/abs/2612.28106)|**[link](https://github.com/tazolabs/DECIDE)**|
 |**2026-12-17**|**TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition**|Shanmukha Vellamcheti et.al.|[2612.27717](http://arxiv.org/abs/2612.27717)|<span class="null">—</span>|
 |**2026-12-16**|**Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents**|Zijian Xu et.al.|[2612.27408](http://arxiv.org/abs/2612.27408)|<span class="null">—</span>|
 |**2026-12-16**|**Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization**|Ghazaleh Khodabandelou et.al.|[2612.27307](http://arxiv.org/abs/2612.27307)|<span class="null">—</span>|
@@ -257,15 +264,8 @@ layout: default
 |**2026-11-28**|**A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators**|Venkata Sai Rajesh Malladi et.al.|[2611.38777](http://arxiv.org/abs/2611.38777)|<span class="null">—</span>|
 |**2026-11-28**|**Short--Long Memory Cooperation for Streaming Scene Reconstruction**|Jiayu Xiong et.al.|[2611.38765](http://arxiv.org/abs/2611.38765)|<span class="null">—</span>|
 |**2026-11-28**|**A 13CO and C18O Study of the Planck Cold Clump G148.04+0.11 - probing the initial conditions of star cluster formation**|Larry K. Morgan et.al.|[2611.38559](http://arxiv.org/abs/2611.38559)|<span class="null">—</span>|
-|**2026-11-28**|**United We Stand: An Emergent Wage Phillips Curve from Collective Bargaining in an Agent-Based Goodwin Model**|Agustín Caputo Bugallo et.al.|[2611.38425](http://arxiv.org/abs/2611.38425)|<span class="null">—</span>|
-|**2026-11-27**|**Strategic Repayment on Graphons: Which Payment Freezes Survive Network Sampling**|Hicham El Kaissi et.al.|[2611.38328](http://arxiv.org/abs/2611.38328)|<span class="null">—</span>|
-|**2026-11-27**|**StablePrivacy: Zero-Shot Full-Body Video Anonymization Using Diffusion Models For Downstream Data Utility**|Rohit Bharadwaj et.al.|[2611.38312](http://arxiv.org/abs/2611.38312)|<span class="null">—</span>|
-|**2026-11-27**|**RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures**|Minjae Choi et.al.|[2611.37751](http://arxiv.org/abs/2611.37751)|<span class="null">—</span>|
-|**2026-11-27**|**Collective Criticality through Adaptive Investor-Market Feedback**|Jiazhen Liu et.al.|[2611.37279](http://arxiv.org/abs/2611.37279)|<span class="null">—</span>|
-|**2026-11-27**|**Agent-OBJ: Prompt-Driven 3D Adversaries for Multi-modal Perception**|Bing Li et.al.|[2611.37251](http://arxiv.org/abs/2611.37251)|<span class="null">—</span>|
-|**2026-11-27**|**LLM Agent Performance on Obfuscated Financial Data**|David Bencsik et.al.|[2611.37177](http://arxiv.org/abs/2611.37177)|<span class="null">—</span>|
 
-> Showing the latest 200 of 325 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 332 papers, see the [archive](#archive) for all.
 
 <h2 id="ai与经济学">AI与经济学</h2>
 
@@ -313,6 +313,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Where Do Configurations Become Sufficient? Estimating Configurational Sufficiency Frontiers With SuF-QCA**|Yuki Toyoda et.al.|[2612.29227](http://arxiv.org/abs/2612.29227)|<span class="null">—</span>|
 |**2026-12-17**|**Provenance Verification for Vision-Language Models Robust to Downstream Adaptation**|Hongyi Miao et.al.|[2612.28008](http://arxiv.org/abs/2612.28008)|<span class="null">—</span>|
 |**2026-12-15**|**SPECTER3: Embeddings for Scientific Search and Patent Retrieval**|Shriya Atmakuri et.al.|[2612.23488](http://arxiv.org/abs/2612.23488)|<span class="null">—</span>|
 |**2026-12-14**|**Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy**|Karolina Łempicka-Mirek et.al.|[2612.22808](http://arxiv.org/abs/2612.22808)|<span class="null">—</span>|
