@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,7 +22,7 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[35](./docs/archive/2026/城市经济.md)|[332](./docs/archive/2026/金融学.md)|[37](./docs/archive/2026/AI与经济学.md)|[57](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[35](./docs/archive/2026/城市经济.md)|[340](./docs/archive/2026/金融学.md)|[37](./docs/archive/2026/AI与经济学.md)|[58](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
@@ -64,12 +64,20 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning**|Xinyuan Yuan et.al.|[2612.30528](http://arxiv.org/abs/2612.30528)|null|
+|**2026-12-18**|**A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation**|Selçuk Yazar et.al.|[2612.30235](http://arxiv.org/abs/2612.30235)|null|
+|**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211](http://arxiv.org/abs/2612.30211)|null|
+|**2026-12-18**|**Atomic Authorization for Liquidity Optimization in Cross-Border Mobile Financial Services**|Jibanananda Sana et.al.|[2612.30080](http://arxiv.org/abs/2612.30080)|null|
+|**2026-12-18**|**FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine**|Keshen Zhou et.al.|[2612.29975](http://arxiv.org/abs/2612.29975)|null|
+|**2026-12-18**|**PIMeval-Area: Compositional Area Modeling for DRAM-Based Processing-in-Memory**|Deyuan Guo et.al.|[2612.29893](http://arxiv.org/abs/2612.29893)|null|
+|**2026-12-17**|**Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm**|Qinsi Wang et.al.|[2612.29759](http://arxiv.org/abs/2612.29759)|null|
+|**2026-12-17**|**Adaptive Directional Lipschitz Matrices for IOS-Assisted Coverage in Underground Mines with Intermittent CSI**|Muhammad Khalil et.al.|[2612.29745](http://arxiv.org/abs/2612.29745)|null|
 |**2026-12-17**|**ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation**|Hao Shi et.al.|[2612.29305](http://arxiv.org/abs/2612.29305)|null|
 |**2026-12-17**|**Distribution-Based Synthetic Responses Support Psychometric Item Pretesting**|Joe Watson et.al.|[2612.29211](http://arxiv.org/abs/2612.29211)|null|
 |**2026-12-17**|**More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies**|Bernardo Alves Furtado et.al.|[2612.29189](http://arxiv.org/abs/2612.29189)|**[link](https://github.com/bafurtado/ps3)**|
@@ -262,18 +270,10 @@
 |**2026-11-29**|**Variance-weighted measurement planning and rank-aware adaptive precision for quantum subspace eigensolvers**|Ginanjar Utama et.al.|[2611.39733](http://arxiv.org/abs/2611.39733)|null|
 |**2026-11-29**|**CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills**|Jiayin Feng et.al.|[2611.39730](http://arxiv.org/abs/2611.39730)|**[link](https://github.com/ooYooYoo/CRAFTS_code)**|
 |**2026-11-29**|**When Should a Language Model Change Its Move? Paired Shot and Pass Decisions in Purdue Football Chess**|Yuanrui Chen et.al.|[2611.39702](http://arxiv.org/abs/2611.39702)|null|
-|**2026-11-29**|**EmbodiedBrain: 3D Visual Harness for Embodied Agents**|Xinze Du et.al.|[2611.39655](http://arxiv.org/abs/2611.39655)|null|
-|**2026-11-29**|**Energy as the Fourth NTN Service: Powering Night-Side HAPS from Orbit**|Mukhtiar Ahmad et.al.|[2611.39496](http://arxiv.org/abs/2611.39496)|null|
-|**2026-11-29**|**Observing Quietly, Assisting Precisely: Detecting Personal Items based on Video Observation**|Yechi Ma et.al.|[2611.39315](http://arxiv.org/abs/2611.39315)|null|
-|**2026-11-28**|**Self-normalized jump test for high-frequency data**|Ting Tin Ma et.al.|[2611.38967](http://arxiv.org/abs/2611.38967)|null|
-|**2026-11-28**|**The Exact Stabilizability Threshold for the Belgian Chocolate Problem**|Xiang Ji et.al.|[2611.38786](http://arxiv.org/abs/2611.38786)|null|
-|**2026-11-28**|**A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators**|Venkata Sai Rajesh Malladi et.al.|[2611.38777](http://arxiv.org/abs/2611.38777)|null|
-|**2026-11-28**|**Short--Long Memory Cooperation for Streaming Scene Reconstruction**|Jiayu Xiong et.al.|[2611.38765](http://arxiv.org/abs/2611.38765)|null|
-|**2026-11-28**|**A 13CO and C18O Study of the Planck Cold Clump G148.04+0.11 - probing the initial conditions of star cluster formation**|Larry K. Morgan et.al.|[2611.38559](http://arxiv.org/abs/2611.38559)|null|
 
-> Showing the latest 200 of 332 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 340 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -317,12 +317,13 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## 企业创新
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Data-Driven Risk Assessment of Software Modifications Using Adaptive Status Scoring**|Naveen Kumar Kancham et.al.|[2612.29456](http://arxiv.org/abs/2612.29456)|null|
 |**2026-12-17**|**Where Do Configurations Become Sufficient? Estimating Configurational Sufficiency Frontiers With SuF-QCA**|Yuki Toyoda et.al.|[2612.29227](http://arxiv.org/abs/2612.29227)|null|
 |**2026-12-17**|**Provenance Verification for Vision-Language Models Robust to Downstream Adaptation**|Hongyi Miao et.al.|[2612.28008](http://arxiv.org/abs/2612.28008)|null|
 |**2026-12-15**|**SPECTER3: Embeddings for Scientific Search and Patent Retrieval**|Shriya Atmakuri et.al.|[2612.23488](http://arxiv.org/abs/2612.23488)|null|
@@ -381,7 +382,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
