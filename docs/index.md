@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.22</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.23</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[35](./archive/2026/城市经济.md)|[357](./archive/2026/金融学.md)|[37](./archive/2026/AI与经济学.md)|[58](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[35](./archive/2026/城市经济.md)|[357](./archive/2026/金融学.md)|[37](./archive/2026/AI与经济学.md)|[60](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -313,6 +313,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**Estimating the Economic Complexity of Services through the Organization of Work**|Viktor Stojkoski et.al.|[2612.34847](http://arxiv.org/abs/2612.34847)|<span class="null">—</span>|
+|**2026-12-21**|**ClockRace on TGB-Seq: Exact Paths and Walks for Predicting Unseen Temporal Links**|Tero Keski-Valkama et.al.|[2612.34514](http://arxiv.org/abs/2612.34514)|**[link](https://github.com/Hypersleep-ai/clockrace-tgb-seq)**|
 |**2026-12-17**|**Data-Driven Risk Assessment of Software Modifications Using Adaptive Status Scoring**|Naveen Kumar Kancham et.al.|[2612.29456](http://arxiv.org/abs/2612.29456)|<span class="null">—</span>|
 |**2026-12-17**|**Where Do Configurations Become Sufficient? Estimating Configurational Sufficiency Frontiers With SuF-QCA**|Yuki Toyoda et.al.|[2612.29227](http://arxiv.org/abs/2612.29227)|<span class="null">—</span>|
 |**2026-12-17**|**Provenance Verification for Vision-Language Models Robust to Downstream Adaptation**|Hongyi Miao et.al.|[2612.28008](http://arxiv.org/abs/2612.28008)|<span class="null">—</span>|
