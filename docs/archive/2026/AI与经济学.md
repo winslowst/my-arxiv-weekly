@@ -1,8 +1,10 @@
 ## AI与经济学 (2026)
-> 37 papers, [archive 2026](./README.md)
+> 39 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Diffusion Limit of Mean-field MDPs with Randomized Policies and Common Noises**|Yanwei Jia et.al.|[2612.38391](http://arxiv.org/abs/2612.38391)|<span class="null">—</span>|
+|**2026-12-22**|**Statistical Inference for Conditional Group Fairness via Adaptive-Bandwidth MMD**|Youwu Lin et.al.|[2612.37483](http://arxiv.org/abs/2612.37483)|<span class="null">—</span>|
 |**2026-12-10**|**Benchmarking Causal Machine Learning for Heterogeneous Dose-Response in African Smallholder Agriculture**|Diego Quintero et.al.|[2612.16834](http://arxiv.org/abs/2612.16834)|<span class="null">—</span>|
 |**2026-12-10**|**Strategic Games and Algorithmic Secrecy**|Ignacio Cofone et.al.|[2612.16831](http://arxiv.org/abs/2612.16831)|<span class="null">—</span>|
 |**2026-12-04**|**Assessing conditional average treatment effect estimates via matching**|Feipeng Liu et.al.|[2612.07036](http://arxiv.org/abs/2612.07036)|<span class="null">—</span>|
