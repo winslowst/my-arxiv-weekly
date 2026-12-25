@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.24</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.25</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[36](./archive/2026/城市经济.md)|[380](./archive/2026/金融学.md)|[39](./archive/2026/AI与经济学.md)|[64](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[36](./archive/2026/城市经济.md)|[386](./archive/2026/金融学.md)|[39](./archive/2026/AI与经济学.md)|[65](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -65,6 +65,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Grant or Loan? Allocating Impact Capital under Scarcity**|Christian Jaag et.al.|[2612.40709](http://arxiv.org/abs/2612.40709)|<span class="null">—</span>|
+|**2026-12-24**|**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**|Wei Ma et.al.|[2612.40396](http://arxiv.org/abs/2612.40396)|<span class="null">—</span>|
+|**2026-12-24**|**Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection**|Geonu Lee et.al.|[2612.40301](http://arxiv.org/abs/2612.40301)|**[link](https://github.com/Geonu-Lee/CRU3D-AD)**|
+|**2026-12-24**|**Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture**|Yeying Fan et.al.|[2612.40207](http://arxiv.org/abs/2612.40207)|<span class="null">—</span>|
+|**2026-12-24**|**MemAnchor: Memory-Anchored Denoising for Video World Models**|Yunyi Chen et.al.|[2612.40151](http://arxiv.org/abs/2612.40151)|<span class="null">—</span>|
+|**2026-12-23**|**Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets**|Benjamin Gillen et.al.|[2612.39882](http://arxiv.org/abs/2612.39882)|<span class="null">—</span>|
 |**2026-12-23**|**Selective Prototypical Alignment with Negative Mixup for Multi-Positive and Unlabeled Learning**|Botai Yuan et.al.|[2612.38933](http://arxiv.org/abs/2612.38933)|<span class="null">—</span>|
 |**2026-12-23**|**FormaMem: Quality-Cost Trade-offs in Mixed Text-Image Memory**|Alvin Liu et.al.|[2612.38334](http://arxiv.org/abs/2612.38334)|<span class="null">—</span>|
 |**2026-12-23**|**Learning Paired Image-Text Modes for Multimodal Dataset Distillation**|Sahar Rahimi Malakshan et.al.|[2612.38161](http://arxiv.org/abs/2612.38161)|**[link](https://github.com/SaharR1372/CM2)**|
@@ -75,7 +81,7 @@ layout: default
 |**2026-12-22**|**DualLog: Dual View Log Envelope Features for Multimodal EEG-EMG Classification**|Jun-Young Kim et.al.|[2612.36401](http://arxiv.org/abs/2612.36401)|<span class="null">—</span>|
 |**2026-12-22**|**What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method**|Artur Sepp et.al.|[2612.36323](http://arxiv.org/abs/2612.36323)|<span class="null">—</span>|
 |**2026-12-22**|**Semi-Quantum Money from Trapdoor One-Way Permutations**|Mohammed Barhoush et.al.|[2612.36304](http://arxiv.org/abs/2612.36304)|<span class="null">—</span>|
-|**2026-12-22**|**BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory**|Jianhong Xin et.al.|[2612.36217](http://arxiv.org/abs/2612.36217)|<span class="null">—</span>|
+|**2026-12-23**|**BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory**|Jianhong Xin et.al.|[2612.36217](http://arxiv.org/abs/2612.36217)|<span class="null">—</span>|
 |**2026-12-21**|**Do LLMs Have Research Taste? An Analysis Using BoLeBench**|Minglai Yang et.al.|[2612.35887](http://arxiv.org/abs/2612.35887)|<span class="null">—</span>|
 |**2026-12-21**|**FRESCO: Evaluating Authorization Freshness Across Independently Committing Systems in Banking and Insurance**|Manjari Mettu et.al.|[2612.35541](http://arxiv.org/abs/2612.35541)|**[link](https://github.com/joyjitroy/FRESCO)**|
 |**2026-12-21**|**Quantile Mixture Models: Theory and Applications**|Luis Alvarez et.al.|[2612.35512](http://arxiv.org/abs/2612.35512)|<span class="null">—</span>|
@@ -259,14 +265,8 @@ layout: default
 |**2026-12-03**|**LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors**|Ziqi Zhu et.al.|[2612.05082](http://arxiv.org/abs/2612.05082)|<span class="null">—</span>|
 |**2026-12-03**|**Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank**|Yihang Zhang et.al.|[2612.05081](http://arxiv.org/abs/2612.05081)|<span class="null">—</span>|
 |**2026-12-03**|**Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models**|Bibek Nagpal et.al.|[2612.05046](http://arxiv.org/abs/2612.05046)|<span class="null">—</span>|
-|**2026-12-03**|**Task-Oriented Variable-Rate DCVC-RT for Object Detection**|Dang Bui Dinh et.al.|[2612.04981](http://arxiv.org/abs/2612.04981)|<span class="null">—</span>|
-|**2026-12-03**|**Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters**|Xiang Ao et.al.|[2612.04974](http://arxiv.org/abs/2612.04974)|**[link](https://github.com/borawhocodess/fm4sd)**|
-|**2026-12-03**|**Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus**|Tumendelger Lkhagvasuren et.al.|[2612.04867](http://arxiv.org/abs/2612.04867)|<span class="null">—</span>|
-|**2026-12-03**|**On the identification of the variation of the volatility process from European option prices**|Pu Ern Kow et.al.|[2612.04789](http://arxiv.org/abs/2612.04789)|<span class="null">—</span>|
-|**2026-12-03**|**Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks**|Pablo Rivas et.al.|[2612.04756](http://arxiv.org/abs/2612.04756)|<span class="null">—</span>|
-|**2026-12-02**|**BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents**|Abdalla Mohamed et.al.|[2612.04538](http://arxiv.org/abs/2612.04538)|<span class="null">—</span>|
 
-> Showing the latest 200 of 380 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 386 papers, see the [archive](#archive) for all.
 
 <h2 id="ai与经济学">AI与经济学</h2>
 
@@ -316,6 +316,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Exploring the Patent Landscape of Data Center Power Technologies Using LLMs**|Jaiwin Mehta et.al.|[2612.40118](http://arxiv.org/abs/2612.40118)|<span class="null">—</span>|
 |**2026-12-23**|**Revision-Adaptive Patent Classification: Assigning Newly Introduced IPC Symbols without Task-Specific Retraining**|I-Lin Ho et.al.|[2612.38698](http://arxiv.org/abs/2612.38698)|<span class="null">—</span>|
 |**2026-12-23**|**Performance of the LHCb Upgrade I detector in Run 3**| LHCb collaboration et.al.|[2612.38667](http://arxiv.org/abs/2612.38667)|<span class="null">—</span>|
 |**2026-12-23**|**Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers**|Ramy Atawia et.al.|[2612.38286](http://arxiv.org/abs/2612.38286)|<span class="null">—</span>|

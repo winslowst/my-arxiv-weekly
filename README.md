@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,7 +22,7 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[36](./docs/archive/2026/城市经济.md)|[380](./docs/archive/2026/金融学.md)|[39](./docs/archive/2026/AI与经济学.md)|[64](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[36](./docs/archive/2026/城市经济.md)|[386](./docs/archive/2026/金融学.md)|[39](./docs/archive/2026/AI与经济学.md)|[65](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
@@ -65,12 +65,18 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Grant or Loan? Allocating Impact Capital under Scarcity**|Christian Jaag et.al.|[2612.40709](http://arxiv.org/abs/2612.40709)|null|
+|**2026-12-24**|**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**|Wei Ma et.al.|[2612.40396](http://arxiv.org/abs/2612.40396)|null|
+|**2026-12-24**|**Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection**|Geonu Lee et.al.|[2612.40301](http://arxiv.org/abs/2612.40301)|**[link](https://github.com/Geonu-Lee/CRU3D-AD)**|
+|**2026-12-24**|**Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture**|Yeying Fan et.al.|[2612.40207](http://arxiv.org/abs/2612.40207)|null|
+|**2026-12-24**|**MemAnchor: Memory-Anchored Denoising for Video World Models**|Yunyi Chen et.al.|[2612.40151](http://arxiv.org/abs/2612.40151)|null|
+|**2026-12-23**|**Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets**|Benjamin Gillen et.al.|[2612.39882](http://arxiv.org/abs/2612.39882)|null|
 |**2026-12-23**|**Selective Prototypical Alignment with Negative Mixup for Multi-Positive and Unlabeled Learning**|Botai Yuan et.al.|[2612.38933](http://arxiv.org/abs/2612.38933)|null|
 |**2026-12-23**|**FormaMem: Quality-Cost Trade-offs in Mixed Text-Image Memory**|Alvin Liu et.al.|[2612.38334](http://arxiv.org/abs/2612.38334)|null|
 |**2026-12-23**|**Learning Paired Image-Text Modes for Multimodal Dataset Distillation**|Sahar Rahimi Malakshan et.al.|[2612.38161](http://arxiv.org/abs/2612.38161)|**[link](https://github.com/SaharR1372/CM2)**|
@@ -81,7 +87,7 @@
 |**2026-12-22**|**DualLog: Dual View Log Envelope Features for Multimodal EEG-EMG Classification**|Jun-Young Kim et.al.|[2612.36401](http://arxiv.org/abs/2612.36401)|null|
 |**2026-12-22**|**What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method**|Artur Sepp et.al.|[2612.36323](http://arxiv.org/abs/2612.36323)|null|
 |**2026-12-22**|**Semi-Quantum Money from Trapdoor One-Way Permutations**|Mohammed Barhoush et.al.|[2612.36304](http://arxiv.org/abs/2612.36304)|null|
-|**2026-12-22**|**BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory**|Jianhong Xin et.al.|[2612.36217](http://arxiv.org/abs/2612.36217)|null|
+|**2026-12-23**|**BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory**|Jianhong Xin et.al.|[2612.36217](http://arxiv.org/abs/2612.36217)|null|
 |**2026-12-21**|**Do LLMs Have Research Taste? An Analysis Using BoLeBench**|Minglai Yang et.al.|[2612.35887](http://arxiv.org/abs/2612.35887)|null|
 |**2026-12-21**|**FRESCO: Evaluating Authorization Freshness Across Independently Committing Systems in Banking and Insurance**|Manjari Mettu et.al.|[2612.35541](http://arxiv.org/abs/2612.35541)|**[link](https://github.com/joyjitroy/FRESCO)**|
 |**2026-12-21**|**Quantile Mixture Models: Theory and Applications**|Luis Alvarez et.al.|[2612.35512](http://arxiv.org/abs/2612.35512)|null|
@@ -265,16 +271,10 @@
 |**2026-12-03**|**LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors**|Ziqi Zhu et.al.|[2612.05082](http://arxiv.org/abs/2612.05082)|null|
 |**2026-12-03**|**Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank**|Yihang Zhang et.al.|[2612.05081](http://arxiv.org/abs/2612.05081)|null|
 |**2026-12-03**|**Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models**|Bibek Nagpal et.al.|[2612.05046](http://arxiv.org/abs/2612.05046)|null|
-|**2026-12-03**|**Task-Oriented Variable-Rate DCVC-RT for Object Detection**|Dang Bui Dinh et.al.|[2612.04981](http://arxiv.org/abs/2612.04981)|null|
-|**2026-12-03**|**Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters**|Xiang Ao et.al.|[2612.04974](http://arxiv.org/abs/2612.04974)|**[link](https://github.com/borawhocodess/fm4sd)**|
-|**2026-12-03**|**Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus**|Tumendelger Lkhagvasuren et.al.|[2612.04867](http://arxiv.org/abs/2612.04867)|null|
-|**2026-12-03**|**On the identification of the variation of the volatility process from European option prices**|Pu Ern Kow et.al.|[2612.04789](http://arxiv.org/abs/2612.04789)|null|
-|**2026-12-03**|**Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks**|Pablo Rivas et.al.|[2612.04756](http://arxiv.org/abs/2612.04756)|null|
-|**2026-12-02**|**BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents**|Abdalla Mohamed et.al.|[2612.04538](http://arxiv.org/abs/2612.04538)|null|
 
-> Showing the latest 200 of 380 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 386 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -320,12 +320,13 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## 企业创新
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Exploring the Patent Landscape of Data Center Power Technologies Using LLMs**|Jaiwin Mehta et.al.|[2612.40118](http://arxiv.org/abs/2612.40118)|null|
 |**2026-12-23**|**Revision-Adaptive Patent Classification: Assigning Newly Introduced IPC Symbols without Task-Specific Retraining**|I-Lin Ho et.al.|[2612.38698](http://arxiv.org/abs/2612.38698)|null|
 |**2026-12-23**|**Performance of the LHCb Upgrade I detector in Run 3**| LHCb collaboration et.al.|[2612.38667](http://arxiv.org/abs/2612.38667)|null|
 |**2026-12-23**|**Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers**|Ramy Atawia et.al.|[2612.38286](http://arxiv.org/abs/2612.38286)|null|
@@ -391,7 +392,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
