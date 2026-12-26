@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.25</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.26</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[36](./archive/2026/城市经济.md)|[386](./archive/2026/金融学.md)|[39](./archive/2026/AI与经济学.md)|[65](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[36](./archive/2026/城市经济.md)|[393](./archive/2026/金融学.md)|[39](./archive/2026/AI与经济学.md)|[65](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -65,6 +65,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Learning to Trade Efficiently with Financial World Models**|Humzah Merchant et.al.|[2612.41421](http://arxiv.org/abs/2612.41421)|<span class="null">—</span>|
+|**2026-12-24**|**A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking**|Dong Bui-Huu et.al.|[2612.41413](http://arxiv.org/abs/2612.41413)|<span class="null">—</span>|
+|**2026-12-24**|**Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos**|Sumit Chaturvedi et.al.|[2612.41394](http://arxiv.org/abs/2612.41394)|<span class="null">—</span>|
+|**2026-12-24**|**On Dominant Eigenvectors of Toeplitz Covariance Matrices**|Cristian R. Rojas et.al.|[2612.41330](http://arxiv.org/abs/2612.41330)|<span class="null">—</span>|
+|**2026-12-24**|**Contextualized Hypotheses for Real-Time Online Video Anomaly Detection**|Riccardo Benevelli et.al.|[2612.41140](http://arxiv.org/abs/2612.41140)|<span class="null">—</span>|
+|**2026-12-24**|**Quantum Resource Geometry and Regge Curvature**|A. M. Silva et.al.|[2612.41042](http://arxiv.org/abs/2612.41042)|<span class="null">—</span>|
+|**2026-12-24**|**SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue**|José Carlos García Ortega et.al.|[2612.40932](http://arxiv.org/abs/2612.40932)|<span class="null">—</span>|
 |**2026-12-24**|**Grant or Loan? Allocating Impact Capital under Scarcity**|Christian Jaag et.al.|[2612.40709](http://arxiv.org/abs/2612.40709)|<span class="null">—</span>|
 |**2026-12-24**|**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**|Wei Ma et.al.|[2612.40396](http://arxiv.org/abs/2612.40396)|<span class="null">—</span>|
 |**2026-12-24**|**Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection**|Geonu Lee et.al.|[2612.40301](http://arxiv.org/abs/2612.40301)|**[link](https://github.com/Geonu-Lee/CRU3D-AD)**|
@@ -258,15 +265,8 @@ layout: default
 |**2026-12-03**|**One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit**|Haoxuan Jia et.al.|[2612.05638](http://arxiv.org/abs/2612.05638)|<span class="null">—</span>|
 |**2026-12-03**|**CaliPath: Causally Calibrated Shared and Routed Pathways for Continual Learning**|QiHe Liu et.al.|[2612.05589](http://arxiv.org/abs/2612.05589)|<span class="null">—</span>|
 |**2026-12-03**|**Evaluating Resting-State EEG Foundation Models for Psychiatric Classification: Clinical Specificity, Cohort Composition, and Zero-Shot Cross-Site Transfer**|Jasmeet Singh Bindra et.al.|[2612.05228](http://arxiv.org/abs/2612.05228)|<span class="null">—</span>|
-|**2026-12-03**|**What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control**|Junyang Shu et.al.|[2612.05151](http://arxiv.org/abs/2612.05151)|**[link](https://github.com/VDIGPKU/PSM)**|
-|**2026-12-03**|**CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning**|Wei Wang et.al.|[2612.05148](http://arxiv.org/abs/2612.05148)|<span class="null">—</span>|
-|**2026-12-03**|**GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?**|Leandro Yu Jin Liang et.al.|[2612.05134](http://arxiv.org/abs/2612.05134)|<span class="null">—</span>|
-|**2026-12-03**|**Reconfigurable silicon Talbot processor for user-defined rational repetition-rate control using a parallel microring bank**|José Capmany et.al.|[2612.05096](http://arxiv.org/abs/2612.05096)|<span class="null">—</span>|
-|**2026-12-03**|**LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors**|Ziqi Zhu et.al.|[2612.05082](http://arxiv.org/abs/2612.05082)|<span class="null">—</span>|
-|**2026-12-03**|**Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank**|Yihang Zhang et.al.|[2612.05081](http://arxiv.org/abs/2612.05081)|<span class="null">—</span>|
-|**2026-12-03**|**Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models**|Bibek Nagpal et.al.|[2612.05046](http://arxiv.org/abs/2612.05046)|<span class="null">—</span>|
 
-> Showing the latest 200 of 386 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 393 papers, see the [archive](#archive) for all.
 
 <h2 id="ai与经济学">AI与经济学</h2>
 

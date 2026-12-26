@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,7 +22,7 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[36](./docs/archive/2026/城市经济.md)|[386](./docs/archive/2026/金融学.md)|[39](./docs/archive/2026/AI与经济学.md)|[65](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[36](./docs/archive/2026/城市经济.md)|[393](./docs/archive/2026/金融学.md)|[39](./docs/archive/2026/AI与经济学.md)|[65](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
@@ -65,12 +65,19 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Learning to Trade Efficiently with Financial World Models**|Humzah Merchant et.al.|[2612.41421](http://arxiv.org/abs/2612.41421)|null|
+|**2026-12-24**|**A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking**|Dong Bui-Huu et.al.|[2612.41413](http://arxiv.org/abs/2612.41413)|null|
+|**2026-12-24**|**Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos**|Sumit Chaturvedi et.al.|[2612.41394](http://arxiv.org/abs/2612.41394)|null|
+|**2026-12-24**|**On Dominant Eigenvectors of Toeplitz Covariance Matrices**|Cristian R. Rojas et.al.|[2612.41330](http://arxiv.org/abs/2612.41330)|null|
+|**2026-12-24**|**Contextualized Hypotheses for Real-Time Online Video Anomaly Detection**|Riccardo Benevelli et.al.|[2612.41140](http://arxiv.org/abs/2612.41140)|null|
+|**2026-12-24**|**Quantum Resource Geometry and Regge Curvature**|A. M. Silva et.al.|[2612.41042](http://arxiv.org/abs/2612.41042)|null|
+|**2026-12-24**|**SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue**|José Carlos García Ortega et.al.|[2612.40932](http://arxiv.org/abs/2612.40932)|null|
 |**2026-12-24**|**Grant or Loan? Allocating Impact Capital under Scarcity**|Christian Jaag et.al.|[2612.40709](http://arxiv.org/abs/2612.40709)|null|
 |**2026-12-24**|**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**|Wei Ma et.al.|[2612.40396](http://arxiv.org/abs/2612.40396)|null|
 |**2026-12-24**|**Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection**|Geonu Lee et.al.|[2612.40301](http://arxiv.org/abs/2612.40301)|**[link](https://github.com/Geonu-Lee/CRU3D-AD)**|
@@ -264,17 +271,10 @@
 |**2026-12-03**|**One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit**|Haoxuan Jia et.al.|[2612.05638](http://arxiv.org/abs/2612.05638)|null|
 |**2026-12-03**|**CaliPath: Causally Calibrated Shared and Routed Pathways for Continual Learning**|QiHe Liu et.al.|[2612.05589](http://arxiv.org/abs/2612.05589)|null|
 |**2026-12-03**|**Evaluating Resting-State EEG Foundation Models for Psychiatric Classification: Clinical Specificity, Cohort Composition, and Zero-Shot Cross-Site Transfer**|Jasmeet Singh Bindra et.al.|[2612.05228](http://arxiv.org/abs/2612.05228)|null|
-|**2026-12-03**|**What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control**|Junyang Shu et.al.|[2612.05151](http://arxiv.org/abs/2612.05151)|**[link](https://github.com/VDIGPKU/PSM)**|
-|**2026-12-03**|**CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning**|Wei Wang et.al.|[2612.05148](http://arxiv.org/abs/2612.05148)|null|
-|**2026-12-03**|**GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?**|Leandro Yu Jin Liang et.al.|[2612.05134](http://arxiv.org/abs/2612.05134)|null|
-|**2026-12-03**|**Reconfigurable silicon Talbot processor for user-defined rational repetition-rate control using a parallel microring bank**|José Capmany et.al.|[2612.05096](http://arxiv.org/abs/2612.05096)|null|
-|**2026-12-03**|**LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors**|Ziqi Zhu et.al.|[2612.05082](http://arxiv.org/abs/2612.05082)|null|
-|**2026-12-03**|**Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank**|Yihang Zhang et.al.|[2612.05081](http://arxiv.org/abs/2612.05081)|null|
-|**2026-12-03**|**Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models**|Bibek Nagpal et.al.|[2612.05046](http://arxiv.org/abs/2612.05046)|null|
 
-> Showing the latest 200 of 386 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 393 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -320,7 +320,7 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## 企业创新
 
@@ -392,7 +392,7 @@
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
