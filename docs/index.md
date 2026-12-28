@@ -76,7 +76,7 @@ layout: default
 |**2026-12-24**|**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**|Wei Ma et.al.|[2612.40396](http://arxiv.org/abs/2612.40396)|<span class="null">—</span>|
 |**2026-12-24**|**Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection**|Geonu Lee et.al.|[2612.40301](http://arxiv.org/abs/2612.40301)|**[link](https://github.com/Geonu-Lee/CRU3D-AD)**|
 |**2026-12-24**|**Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture**|Yeying Fan et.al.|[2612.40207](http://arxiv.org/abs/2612.40207)|<span class="null">—</span>|
-|**2026-12-24**|**MemAnchor: Memory-Anchored Denoising for Video World Models**|Yunyi Chen et.al.|[2612.40151](http://arxiv.org/abs/2612.40151)|<span class="null">—</span>|
+|**2026-12-24**|**MemAnchor: Memory-Anchored Denoising for Video World Models**|Yunyi Chen et.al.|[2612.40151](http://arxiv.org/abs/2612.40151)|**[link](https://github.com/amani-td/World-models)**|
 |**2026-12-23**|**Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets**|Benjamin Gillen et.al.|[2612.39882](http://arxiv.org/abs/2612.39882)|<span class="null">—</span>|
 |**2026-12-23**|**Selective Prototypical Alignment with Negative Mixup for Multi-Positive and Unlabeled Learning**|Botai Yuan et.al.|[2612.38933](http://arxiv.org/abs/2612.38933)|<span class="null">—</span>|
 |**2026-12-23**|**FormaMem: Quality-Cost Trade-offs in Mixed Text-Image Memory**|Alvin Liu et.al.|[2612.38334](http://arxiv.org/abs/2612.38334)|<span class="null">—</span>|
