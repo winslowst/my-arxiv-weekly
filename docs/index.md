@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.30</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.31</p>
 
 <nav class="toc">
 <a href="#城市经济">城市经济</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[37](./archive/2026/城市经济.md)|[428](./archive/2026/金融学.md)|[39](./archive/2026/AI与经济学.md)|[69](./archive/2026/企业创新.md)|
+|[2026](./archive/2026/README.md)|[37](./archive/2026/城市经济.md)|[428](./archive/2026/金融学.md)|[39](./archive/2026/AI与经济学.md)|[70](./archive/2026/企业创新.md)|
 
 <h2 id="城市经济">城市经济</h2>
 
@@ -317,6 +317,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Tenure and Invention**|Yifan Qian et.al.|[2612.47698](http://arxiv.org/abs/2612.47698)|<span class="null">—</span>|
 |**2026-12-29**|**PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings**|Sebastian Erhardt et.al.|[2612.46361](http://arxiv.org/abs/2612.46361)|<span class="null">—</span>|
 |**2026-12-28**|**Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability**|Ashwin Kulkarni et.al.|[2612.45559](http://arxiv.org/abs/2612.45559)|<span class="null">—</span>|
 |**2026-12-27**|**BlenderWorks: Can Multimodal Agents Do Real Work in Blender?**|Tianfei Ren et.al.|[2612.43824](http://arxiv.org/abs/2612.43824)|**[link](https://github.com/nopnor/BlenderWorks)**|
