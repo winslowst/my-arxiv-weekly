@@ -50,7 +50,7 @@ def load_config(config_file:str) -> dict:
                 query = f'({query}) AND ({cats})'
             keywords[k] = query
         return keywords, categories
-    with open(config_file,'r') as f:
+    with open(config_file,'r',encoding='utf-8') as f:
         config = yaml.load(f,Loader=yaml.FullLoader)
         config['kv'], config['kc'] = pretty_filters(**config)
         logging.info(f'config = {config}')
@@ -309,7 +309,7 @@ def update_paper_links(filename, code_check_days = 180, max_code_checks = 300, c
         arxiv_id = re.sub(r'v\d+', '', arxiv_id)
         return date,title,authors,arxiv_id,code
 
-    with open(filename,"r") as f:
+    with open(filename,"r",encoding="utf-8") as f:
         content = f.read()
         if not content:
             m = {}
@@ -320,7 +320,7 @@ def update_paper_links(filename, code_check_days = 180, max_code_checks = 300, c
 
     code_checks = dict()
     if code_checks_path and os.path.exists(code_checks_path):
-        with open(code_checks_path, "r") as f:
+        with open(code_checks_path, "r", encoding="utf-8") as f:
             code_checks = json.load(f)
 
     today = datetime.date.today()
@@ -365,17 +365,17 @@ def update_paper_links(filename, code_check_days = 180, max_code_checks = 300, c
     logging.info(f'{filename}: found the code of {num_found} papers')
 
     # dump to json file
-    with open(filename,"w") as f:
-        json.dump(json_data,f)
+    with open(filename,"w",encoding="utf-8") as f:
+        json.dump(json_data,f,ensure_ascii=False)
     if code_checks_path:
-        with open(code_checks_path,"w") as f:
+        with open(code_checks_path,"w",encoding="utf-8") as f:
             json.dump(code_checks,f)
 
 def update_json_file(filename,data_dict):
     '''
     daily update json file using data_dict
     '''
-    with open(filename,"r") as f:
+    with open(filename,"r",encoding="utf-8") as f:
         content = f.read()
         if not content:
             m = {}
@@ -394,8 +394,8 @@ def update_json_file(filename,data_dict):
             else:
                 json_data[keyword] = papers
 
-    with open(filename,"w") as f:
-        json.dump(json_data,f)
+    with open(filename,"w",encoding="utf-8") as f:
+        json.dump(json_data,f,ensure_ascii=False)
 
 def pretty_math(s:str) -> str:
     ret = ''
@@ -482,7 +482,7 @@ def write_archive(data:dict, archive_dir:str) -> dict:
         for keyword, papers in year_data.items():
             name = keyword.replace(' ','-') + '.md'
             heading = f"{keyword} ({year})"
-            with open(os.path.join(year_dir, name), "w") as f:
+            with open(os.path.join(year_dir, name), "w", encoding="utf-8") as f:
                 f.write(f"## {heading}\n")
                 f.write(f"> {len(papers)} papers, [archive {year}](./README.md)\n\n")
                 write_md_table(f, papers, to_web = True)   # github renders the dash span too
@@ -490,7 +490,7 @@ def write_archive(data:dict, archive_dir:str) -> dict:
             archive[year][keyword] = (len(papers), name)
 
         # the index of this year
-        with open(os.path.join(year_dir, "README.md"), "w") as f:
+        with open(os.path.join(year_dir, "README.md"), "w", encoding="utf-8") as f:
             f.write(f"## Archive {year}\n")
             total = sum(n for n,_ in archive[year].values())
             f.write(f"> {total} papers\n\n")
@@ -540,7 +540,7 @@ def json_to_md(filename,md_filename,
     DateNow = str(DateNow)
     DateNow = DateNow.replace('-','.')
 
-    with open(filename,"r") as f:
+    with open(filename,"r",encoding="utf-8") as f:
         content = f.read()
         if not content:
             data = {}
@@ -553,11 +553,11 @@ def json_to_md(filename,md_filename,
         archive_link = './' + os.path.relpath(archive_dir, os.path.dirname(md_filename) or '.')
 
     # clean README.md if daily already exist else create it
-    with open(md_filename,"w+") as f:
+    with open(md_filename,"w+",encoding="utf-8") as f:
         pass
 
     # write data into README.md
-    with open(md_filename,"a+") as f:
+    with open(md_filename,"a+",encoding="utf-8") as f:
 
         if (use_title == True) and (to_web == True):
             f.write("---\n" + "layout: default\n" + "---\n\n")
@@ -583,7 +583,7 @@ def json_to_md(filename,md_filename,
             f.write('</nav>\n\n')
         elif use_title == True:
             f.write("# 论文周报 · 城市经济 / 金融学 / AI与经济学 / 企业创新\n\n")
-            f.write("> 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。"
+            f.write("> 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex + Crossref（Elsevier/Wiley/OUP/UChicago/INFORMS 等）+ NBER + 可选 Elsevier Scopus 元数据，去重后写入本地 Obsidian 研究库（默认不开启邮件推送）。"
                     "本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。\n\n")
             f.write("## Updated on " + DateNow + "\n")
             f.write(f"> Usage instructions: [here]({usage_link}#usage)\n\n")

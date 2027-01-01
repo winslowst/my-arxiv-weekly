@@ -40,10 +40,9 @@ code_checks_path: './docs/code-checks.json'
 
 # keywords to search, optional "categories" limit the arxiv categories (eg. cs.CV)
 # of one keyword; a top-level "categories" would apply to all keywords.
-# Research directions (as the owner specified): 城市经济、金融学、AI与经济学、企业创新.
-# The filters are English phrases because arXiv indexes almost no Chinese
-# literature. No "categories" on purpose: daily_arxiv.py applies a second
-# primary_category filter which is too narrow for these non-CS topics.
+# Research directions: 城市经济、金融学、AI与经济学、企业创新.
+# Avoid overly generic single words ("Banking", "Patent") that match unrelated
+# CV/physics papers in arXiv full-text search.
 keywords:
     "城市经济":
         filters: ["Urban Economics", "Urban Economy", "Agglomeration Economies",
@@ -51,7 +50,8 @@ keywords:
                   "Urban Spatial Structure", "Urban Labor Market"]
     "金融学":
         filters: ["Corporate Finance", "Financial Economics", "Asset Pricing",
-                  "Banking", "Financial Markets", "Household Finance"]
+                  "Commercial Banking", "Bank Lending", "Financial Markets",
+                  "Household Finance"]
     "AI与经济学":
         filters: ["Artificial Intelligence Economics", "Machine Learning Economics",
                   "Large Language Model Economics", "Causal Machine Learning",
@@ -59,33 +59,34 @@ keywords:
                   "Machine Learning Econometrics"]
     "企业创新":
         filters: ["Firm Innovation", "Corporate Innovation",
-                  "Research and Development Investment", "Patent",
-                  "Technological Innovation", "Entrepreneurship"]
+                  "Research and Development Investment", "Corporate Patent",
+                  "Patent Innovation", "Technological Innovation",
+                  "Entrepreneurship"]
 
 # ---------------------------------------------------------------------------
-# weekly email report (read-only)
+# weekly paper digest (read-only)
 #
-# The weekly job aggregates the arXiv json and journal sources on the fly and
-# sends ONE email. It never writes repo files and never creates a commit.
-# All credentials live in GitHub Actions Secrets (Settings -> Secrets and
-# variables -> Actions): MAIL_USERNAME, MAIL_PASSWORD, optional MAIL_TO,
-# OPENALEX_API_KEY, optional ELSEVIER_API_KEY. Never put a key in this file.
+# Aggregates arXiv + OpenAlex + Crossref (Elsevier/Wiley/OUP/UChicago/INFORMS/
+# Springer/T&F) + NBER Working Papers + optional Elsevier Scopus on the fly.
+# Primary output is local Obsidian notes (--obsidian); email delivery stays off
+# unless explicitly invoked with --send and MAIL_PASSWORD. Never modifies repo
+# data files or creates commits.
 # ---------------------------------------------------------------------------
 weekly_report:
     enabled: True
 
-    # fill in your recipient address(es), or set the MAIL_TO secret instead
+    # fill in recipient address(es) only if enabling email; left empty by default
     to: []
     cc: []
     subject_template: "论文周报 {week}｜{start} ~ {end}"
     timezone: "Asia/Shanghai"
     window_days: 7
-    max_papers_per_keyword: 20
+    max_papers_per_keyword: 25
+    max_per_journal: 6            # prevent a single high-volume journal from crowding out other journals
     send_when_empty: True
-    format: "text"                # text | html
+    format: "html"                # text | html
 
-    # SMTP: defaults below are for QQ Mail; change to your own provider
-    # (163: smtp.163.com:465 ssl; Outlook: smtp.office365.com:587 starttls)
+    # SMTP settings (unused when email delivery is off)
     smtp_host: "smtp.qq.com"
     smtp_port: 465
     smtp_ssl: True
@@ -93,10 +94,9 @@ weekly_report:
     from_name: "my-arxiv-weekly"
     username_from_env: "MAIL_USERNAME"
     password_from_env: "MAIL_PASSWORD"
-    to_from_env: "MAIL_TO"       # optional secret, overrides `to` when set
+    to_from_env: "MAIL_TO"
 
-    # only the four topic names above are reported, so anything outside the
-    # current research directions never leaks into the email
+    # only the four topic names above are reported
     topic_whitelist_from_keywords: True
     arxiv_json_path: './docs/cv-arxiv-daily.json'
     repo_readme_url: "https://github.com/winslowst/my-arxiv-weekly/blob/main/README.md"
@@ -104,38 +104,125 @@ weekly_report:
     sources:
         arxiv: True
         openalex: True
-        elsevier: False           # set True only after adding ELSEVIER_API_KEY
+        crossref: True            # free, covers Elsevier/Wiley/Springer/OUP/UChicago/INFORMS/T&F
+        nber: True                # free, NBER Working Papers via Crossref prefix 10.3386 + RSS
+        elsevier: True            # uses ELSEVIER_API_KEY when present; gracefully skipped otherwise
 
     max_results_per_source: 30
     request_timeout: 20
+    enrich_abstracts: True        # batch-enrich missing abstracts via OpenAlex DOI / arXiv API
 
-    # one broad search phrase per topic for the journal sources; make it more
-    # specific once you have seen a few weeks of results
+    # OpenAlex quality controls: restrict to peer-reviewed journal articles and
+    # drop repository dumps (Zenodo/Figshare/etc.)
+    openalex:
+        only_journal_articles: True
+
+    exclude_sources:
+        - "zenodo"
+        - "figshare"
+        - "osf preprints"
+        - "research square"
+        - "preprints.org"
+        - "authorea"
+        - "hal"
+        - "arxiv"
+        - "world conference of earthquake engineering"
+
+    exclude_title_patterns:
+        - "assignment help"
+        - "assignment writing"
+        - "replication package"
+        - "data and code for"
+        - "editorial board"
+        - "issue information"
+        - "table of contents"
+        - "erratum"
+        - "corrigendum"
+        - "retraction"
+        - "announcements"
+        - "book review"
+        - "call for papers"
+        - "in memoriam"
+        - "front matter"
+        - "back matter"
+        - "cover image"
+        - "acknowledgement to reviewers"
+        - "acknowledgment to reviewers"
+        - "list of reviewers"
+
+    # broad search phrase per topic for OpenAlex / Crossref keyword / Elsevier Scopus
     journal_queries:
         "城市经济": "urban economics"
         "金融学": "corporate finance"
         "AI与经济学": "machine learning economics"
         "企业创新": "firm innovation"
 
-    # OpenAlex `search` is a fuzzy full-text search and returns a lot of noise.
-    # Keep a journal record only when its TITLE contains at least one of the
-    # phrases below (case-insensitive). arXiv records are not gated.
+    # Curated core journals monitored via Crossref ISSN endpoint (Elsevier, Wiley,
+    # OUP, UChicago, INFORMS, SAGE, etc.). `require_gate: False` means the journal
+    # itself is dedicated to that direction; `require_gate: True` means general
+    # top journals filtered by the direction's title gate.
+    crossref_journals:
+        "城市经济":
+            - {name: "Journal of Urban Economics", issn: "0094-1190", publisher: "Elsevier", require_gate: False}
+            - {name: "Regional Science and Urban Economics", issn: "0166-0462", publisher: "Elsevier", require_gate: False}
+            - {name: "Journal of Housing Economics", issn: "1051-1377", publisher: "Elsevier", require_gate: False}
+            - {name: "Cities", issn: "0264-2751", publisher: "Elsevier", require_gate: True}
+            - {name: "Land Use Policy", issn: "0264-8377", publisher: "Elsevier", require_gate: True}
+            - {name: "Journal of Economic Geography", issn: "1468-2702", publisher: "Oxford", require_gate: False}
+            - {name: "Urban Studies", issn: "0042-0980", publisher: "SAGE", require_gate: True}
+            - {name: "Real Estate Economics", issn: "1080-8620", publisher: "Wiley", require_gate: False}
+        "金融学":
+            - {name: "Journal of Financial Economics", issn: "0304-405X", publisher: "Elsevier", require_gate: False}
+            - {name: "Journal of Corporate Finance", issn: "0929-1199", publisher: "Elsevier", require_gate: False}
+            - {name: "Journal of Banking & Finance", issn: "0378-4266", publisher: "Elsevier", require_gate: False}
+            - {name: "The Journal of Finance", issn: "0022-1082", publisher: "Wiley", require_gate: False}
+            - {name: "The Review of Financial Studies", issn: "0893-9454", publisher: "Oxford", require_gate: False}
+            - {name: "Journal of Financial and Quantitative Analysis", issn: "0022-1090", publisher: "Cambridge", require_gate: False}
+            - {name: "Review of Finance", issn: "1572-3097", publisher: "Oxford", require_gate: False}
+        "AI与经济学":
+            - {name: "Management Science", issn: "0025-1909", publisher: "INFORMS", require_gate: True}
+            - {name: "Information Systems Research", issn: "1047-7047", publisher: "INFORMS", require_gate: True}
+            - {name: "Journal of Econometrics", issn: "0304-4076", publisher: "Elsevier", require_gate: True}
+            - {name: "Econometrica", issn: "0012-9682", publisher: "Wiley", require_gate: True}
+            - {name: "American Economic Review", issn: "0002-8282", publisher: "AEA", require_gate: True}
+            - {name: "The Quarterly Journal of Economics", issn: "0033-5533", publisher: "Oxford", require_gate: True}
+            - {name: "Journal of Political Economy", issn: "0022-3808", publisher: "Chicago", require_gate: True}
+        "企业创新":
+            - {name: "Research Policy", issn: "0048-7333", publisher: "Elsevier", require_gate: False}
+            - {name: "Technovation", issn: "0166-4972", publisher: "Elsevier", require_gate: False}
+            - {name: "Technological Forecasting and Social Change", issn: "0040-1625", publisher: "Elsevier", require_gate: True}
+            - {name: "Journal of Business Venturing", issn: "0883-9026", publisher: "Elsevier", require_gate: False}
+            - {name: "Strategic Management Journal", issn: "0143-2095", publisher: "Wiley", require_gate: True}
+            - {name: "Organization Science", issn: "1047-7039", publisher: "INFORMS", require_gate: True}
+            - {name: "Journal of Product Innovation Management", issn: "0737-6782", publisher: "Wiley", require_gate: False}
+
+    # Relevance title gate used for fuzzy search results (OpenAlex / Crossref
+    # keyword / Elsevier / NBER / arXiv / general journals).
     journal_title_gate:
         "城市经济": ["urban", "city", "cities", "metropolitan", "housing",
                     "agglomeration", "land use", "spatial", "real estate",
                     "neighborhood", "neighbourhood", "commut", "transport",
-                    "regional", "place", "density"]
+                    "regional", "zoning", "rent", "suburban", "gentrification"]
         "金融学": ["finance", "financial", "bank", "asset pricing", "stock",
-                  "credit", "capital market", "invest", "monetary", "loan",
-                  "interest rate", "portfolio", "firm value", "liquidity"]
+                  "credit", "capital market", "investor", "investment",
+                  "monetary", "loan", "interest rate", "portfolio",
+                  "firm value", "liquidity", "ipo", "bond", "equity",
+                  "corporate governance", "dividend", "leverage", "hedge fund",
+                  "mutual fund", "venture capital", "private equity", "mortgage"]
         "AI与经济学": ["machine learning", "artificial intelligence",
-                     "large language model", "llm", "algorithm", "causal",
-                     "economet", "computational", "neural", "deep learning",
-                     "generative ai", "predict", "data science"]
+                     "large language model", "llm", "generative ai",
+                     "algorithmic", "causal", "economet", "computational econ",
+                     "automation", "foundation model", "ai adoption",
+                     "ai-generated", "ai trading", "ai outsourcing",
+                     "double machine learning", "prediction policy"]
         "企业创新": ["innovation", "patent", "r&d", "research and development",
-                  "firm", "entrepreneur", "technolog", "invent", "startup",
-                  "productivity", "knowledge spill"]
+                  "entrepreneur", "technolog", "invent", "startup", "start-up",
+                  "productivity", "knowledge spill", "venture", "firm growth",
+                  "digital transformation"]
+
+    # Apply title gate to arXiv too so unrelated CV/physics papers never slip in
+    gate_arxiv: True
 
     elsevier:
-        view: "BASIC"
-        max_results: 50
+        view: ""                  # empty uses default Scopus view (works on free API key)
+        max_results: 25
