@@ -1,8 +1,8 @@
 # 论文周报 · 城市经济 / 金融学 / AI与经济学 / 企业创新
 
-> 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex 期刊元数据推送一封邮件周报。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
+> 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex + Crossref（Elsevier/Wiley/OUP/UChicago/INFORMS 等）+ NBER + 可选 Elsevier Scopus 元数据，去重后写入本地 Obsidian 研究库（默认不开启邮件推送）。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -22,15 +22,16 @@
 
 |Year|城市经济|金融学|AI与经济学|企业创新|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[37](./docs/archive/2026/城市经济.md)|[428](./docs/archive/2026/金融学.md)|[39](./docs/archive/2026/AI与经济学.md)|[70](./docs/archive/2026/企业创新.md)|
+|[2026](./docs/archive/2026/README.md)|[38](./docs/archive/2026/城市经济.md)|[431](./docs/archive/2026/金融学.md)|[39](./docs/archive/2026/AI与经济学.md)|[82](./docs/archive/2026/企业创新.md)|
 
 ## 城市经济
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**Delineating Metropolitan Areas from Nighttime Light Imagery via Temporally Persistent Activity Segmentation**|Longhua Zou et.al.|[2612.50277](http://arxiv.org/abs/2612.50277)|null|
 |**2026-12-15**|**On a Semi-homogeneous Panel Vector Autoregressive Model**|Zihao Pu et.al.|[2612.23754](http://arxiv.org/abs/2612.23754)|null|
 |**2026-12-02**|**Nighttime light coactivation networks map coordinated urban growth worldwide**|Baiyue He et.al.|[2612.03318](http://arxiv.org/abs/2612.03318)|null|
-|**2026-12-23**|**Filtration-Based Orthogonalized Moment Aberration for General Treatment Designs with Structured Experimental Units**|Ming-Chung Chang et.al.|[2611.40955](http://arxiv.org/abs/2611.40955)|null|
+|**2026-12-31**|**Filtration-Based Orthogonalized Moment Aberration for General Treatment Designs with Structured Experimental Units**|Ming-Chung Chang et.al.|[2611.40955](http://arxiv.org/abs/2611.40955)|null|
 |**2026-11-26**|**Universal power law and condensation of wealth or population in nonequilibrium exchange games**|Oleg A. Igoshin et.al.|[2611.36578](http://arxiv.org/abs/2611.36578)|null|
 |**2026-11-25**|**Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces**|Alexis Comber et.al.|[2611.34214](http://arxiv.org/abs/2611.34214)|null|
 |**2026-11-16**|**A Game of Throngs: How Spotlight Tourism Reshapes Local Economies**|Mafalda Batalha et.al.|[2611.21364](http://arxiv.org/abs/2611.21364)|null|
@@ -66,12 +67,15 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## 金融学
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**Stability of Linear Models Under Temporal Aggregation**|Stoyan V. Stoyanov et.al.|[2612.50470](http://arxiv.org/abs/2612.50470)|null|
+|**2026-12-30**|**Time-Varying Asset Pricing Models with Omitted Factors: Nonparametric Estimation and Testing**|Jianhua Mei et.al.|[2612.48492](http://arxiv.org/abs/2612.48492)|null|
+|**2026-12-31**|**Vibe Trading Agent OS: A Dual-Engine Harness Enabling Traditional Investors to Build Trustworthy and Usable Quantitative Strategies**|Dongnuan Tian et.al.|[2612.48039](http://arxiv.org/abs/2612.48039)|**[link](https://github.com/openGildata/Vibe-Trading-GAOS)**|
 |**2026-12-29**|**Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution**|Haomin Luo et.al.|[2612.47016](http://arxiv.org/abs/2612.47016)|null|
 |**2026-12-29**|**StreamingR2V: Towards Long and Interactive Reference-to-Video Generation**|Yiyang Cai et.al.|[2612.46912](http://arxiv.org/abs/2612.46912)|null|
 |**2026-12-29**|**Mean-Field Forward-Backward Stochastic Differential Equations Driven by Sub-Diffusions**|Shuaiqi Zhang et.al.|[2612.46763](http://arxiv.org/abs/2612.46763)|null|
@@ -269,13 +273,10 @@
 |**2026-12-08**|**RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation**|Deshu Chen et.al.|[2612.12668](http://arxiv.org/abs/2612.12668)|null|
 |**2026-12-08**|**Reimagining National Entrance Examinations: A Technology-Based Architecture for Secure, Fair and Resilient Examinations**|Bijendra Nath Jain et.al.|[2612.12534](http://arxiv.org/abs/2612.12534)|null|
 |**2026-12-09**|**Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation**|Minwei Zhao et.al.|[2612.12496](http://arxiv.org/abs/2612.12496)|null|
-|**2026-12-08**|**Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection**|Yichun Wang et.al.|[2612.12423](http://arxiv.org/abs/2612.12423)|null|
-|**2026-12-07**|**GREENBURST Single-Pulse Census of 87 Galactic Millisecond Pulsars**|S. Tabassum et.al.|[2612.12171](http://arxiv.org/abs/2612.12171)|null|
-|**2026-12-07**|**Flocking and non-reciprocity from the semiclassical limit of monitored quantum systems**|Sumilan Banerjee et.al.|[2612.11919](http://arxiv.org/abs/2612.11919)|null|
 
-> Showing the latest 200 of 428 papers, see the [archive](#archive) for all.
+> Showing the latest 200 of 431 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -321,7 +322,7 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## 企业创新
 
@@ -397,8 +398,20 @@
 |**2026-10-14**|**Void-Free Through-Glass Vias for Multilayer Surface-Electrode Ion Traps**|Eike Iseke et.al.|[2610.19736](http://arxiv.org/abs/2610.19736)|null|
 |**2026-10-14**|**Synthetic reaction data from transformation rules for graph-to-sequence pretraining in biodegradation pathway prediction**|Irsyaad Rijwan et.al.|[2610.19640](http://arxiv.org/abs/2610.19640)|null|
 |**2026-10-13**|**Interpreting Paper-to-Patent Citations in AI-Related PMC Articles**|Haowei Li et.al.|[2610.18109](http://arxiv.org/abs/2610.18109)|null|
+|**2026-12-24**|**Allocative Efficiency and the Returns to Innovation**|Koki Okumura et.al.|[2610.14969](http://arxiv.org/abs/2610.14969)|null|
+|**2026-10-02**|**No Women No Innovation? The Effect of Women on Boards on Hard and Soft Innovation in SMEs**|Francesca Pascale et.al.|[2610.03250](http://arxiv.org/abs/2610.03250)|null|
+|**2026-09-25**|**Pushing high angular resolution and high contrast observations on the VLTI from Y to L band with the Asgard instrumental suite: integration status and plans**|Marc-Antoine Martinod et.al.|[2609.24567](http://arxiv.org/abs/2609.24567)|null|
+|**2026-12-12**|**Opening the black box of entrepreneurial AI advice: how internal representations shape opportunity verdicts**|Christian Fisch et.al.|[2609.15277](http://arxiv.org/abs/2609.15277)|null|
+|**2026-09-01**|**AI and the Economy: An Economic Examination of Production, Distribution, Firms, Labor, and Welfare**|Ali Zeytoon-Nejad et.al.|[2609.01263](http://arxiv.org/abs/2609.01263)|null|
+|**2026-09-01**|**Beyond Technological Solutionism: Rethinking XR in Healthcare**|Md Haseen Akhtar et.al.|[2609.01028](http://arxiv.org/abs/2609.01028)|null|
+|**2026-08-28**|**Scrutiny and Conservatism**|Paul H. Y. Cheung et.al.|[2608.28866](http://arxiv.org/abs/2608.28866)|null|
+|**2026-09-22**|**Evaluating Beyond the Screen: Collective Assessment of AI-Generated Business Plans with Resource-Constrained Entrepreneurs**|Qi Zhao et.al.|[2608.16886](http://arxiv.org/abs/2608.16886)|null|
+|**2026-08-14**|**Financial Technologies, Labor Markets, and Wage Inequality: Evidence from Instant Payment Systems**|Carlos Burga et.al.|[2608.13871](http://arxiv.org/abs/2608.13871)|null|
+|**2026-08-11**|**Self-Knowledge Retrieval Augmented Generation Framework for Patent Matching**|Jian Zhang et.al.|[2608.11030](http://arxiv.org/abs/2608.11030)|null|
+|**2026-07-30**|**University as a Melting Pot: Long-term Effects of Internationalization**|Stanislav Avdeev et.al.|[2607.28842](http://arxiv.org/abs/2607.28842)|null|
+|**2026-07-27**|**Gravity-Aligned Vertical Electron-Positron Linear Collider**|Tetsuo Abe et.al.|[2607.24179](http://arxiv.org/abs/2607.24179)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
