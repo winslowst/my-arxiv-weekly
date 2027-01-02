@@ -2,7 +2,7 @@
 
 > 每天抓取 arXiv 新论文，每周一汇总 arXiv + OpenAlex + Crossref（Elsevier/Wiley/OUP/UChicago/INFORMS 等）+ NBER + 可选 Elsevier Scopus 元数据，去重后写入本地 Obsidian 研究库（默认不开启邮件推送）。本仓库由 [cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) fork 改造。
 
-## Updated on 2027.01.01
+## Updated on 2027.01.02
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -67,7 +67,7 @@
 |**2026-05-27**|**Population size and centrality effects on NO2 air pollution across and within European cities**|Yufei Wei et.al.|[2605.28672](http://arxiv.org/abs/2605.28672)|null|
 |**2026-05-22**|**Is Capability a Liability? More Capable Language Models Make Worse Forecasts When It Matters Most**|Nick Merrill et.al.|[2605.22672](http://arxiv.org/abs/2605.22672)|null|
 
-<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270102>back to top</a>)</p>
 
 ## 金融学
 
@@ -276,7 +276,7 @@
 
 > Showing the latest 200 of 431 papers, see the [archive](#archive) for all.
 
-<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270102>back to top</a>)</p>
 
 ## AI与经济学
 
@@ -322,7 +322,7 @@
 |**2026-06-28**|**Persona-Trained Monte Carlo: Estimating Market-Outcome Distributions via Swarms of Persona-Conditioned Neural Policy Bots in a Limit Order Book**|Salavat Ishbulatov et.al.|[2606.29556](http://arxiv.org/abs/2606.29556)|null|
 |**2026-06-23**|**A Step Towards Inherently Interpretable Causal Machine Learning Models For Decision Support**|David Zapata Gonzalez et.al.|[2606.24348](http://arxiv.org/abs/2606.24348)|null|
 
-<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270102>back to top</a>)</p>
 
 ## 企业创新
 
@@ -411,7 +411,7 @@
 |**2026-07-30**|**University as a Melting Pot: Long-term Effects of Internationalization**|Stanislav Avdeev et.al.|[2607.28842](http://arxiv.org/abs/2607.28842)|null|
 |**2026-07-27**|**Gravity-Aligned Vertical Electron-Positron Linear Collider**|Tetsuo Abe et.al.|[2607.24179](http://arxiv.org/abs/2607.24179)|null|
 
-<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270102>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/winslowst/my-arxiv-weekly.svg?style=for-the-badge
 [contributors-url]: https://github.com/winslowst/my-arxiv-weekly/graphs/contributors
